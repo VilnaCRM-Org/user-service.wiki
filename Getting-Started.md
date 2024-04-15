@@ -7,39 +7,29 @@ Welcome to the User Service, a modern PHP microservice for user management, incl
 ### Prerequisites
 
 Before you begin, ensure you have the following installed on your system:
-- Docker
-- Docker Compose
-- Git
+- Docker 25.0.3+
+- Docker Compose 2.24.5+
+- Git 2.34.1+
 
 ### Steps
 
 1. **Clone the Repository**
 
-   Start by cloning the repository to your local machine:
-
-   ```bash
-   git clone https://github.com/VilnaCRM-Org/user-service.git
-   cd user-service
-   ```
-
-   If you're using Windows, make sure to run these commands beforehand:
+   We recommend using Linux to set up this service, but if you're using Windows, make sure to run these commands beforehand:
 
     ```bash
    git config --global core.autocrlf input
    git config --global core.eol lf
    ```
 
-2. **Start the project**
-
-   Use the make command to start the project:
+   Then, start by cloning the repository to your local machine. Note, that the recommended way of doing it is using SSH. Check [this link](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) for more information.
 
    ```bash
-   make start
+   git clone git@github.com:VilnaCRM-Org/user-service.git
+   cd user-service
    ```
-    
-   That's it! Now you can service is ready for work.
 
-3. **Configuration**
+2. **Configuration**
 
     Configuration is managed through environment variables. You can copy `.env` to `.env.local` and customize the environment variables for local development. 
     Here's an example configuration:
@@ -51,12 +41,34 @@ Before you begin, ensure you have the following installed on your system:
     DATABASE_URL="mysql://root:$DB_ROOT_PASSWORD@database:$DB_PORT/$DB_NAME"
     ```
 
+3. **Start the project**
+
+   Use the make command to start the project. It will up the container, install dependencies, and run migrations to the DB.
+
+   ```bash
+   make start
+   ```
+    
+   That's it! Now you can service is ready for work.
+
 
 4. **Quick start guide**
 
-    Once the service is up and running, you can check these URLs for a list of available endpoints and detailed info about them.
+    Once the service runs, you can check these **local** URLs for a list of available endpoints and detailed info about them.
 
    [REST API docs](https://localhost/api/docs)
 
    [GraphQL docs](https://localhost/api/graphql/graphql_playground)
  
+5. **FAQ**
+
+    If something goes wrong, try executing this sequence of commands:
+
+   ```bash
+   make down
+   make cache-clear
+   make fix-perms
+   make install
+   make doctrine-migrations-migrate
+   make up
+   ```
