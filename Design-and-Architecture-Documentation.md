@@ -39,8 +39,6 @@ Hexagonal Architecture, also known as Ports and Adapters Architecture, is a soft
 
 The key concept of Hexagonal Architecture is the distinction between the application's core business logic and its external interfaces, such as databases, user interfaces, or external services. These external interfaces are represented by ports, which define the contract or interface that the core logic interacts with. Adapters are then used to connect these ports to the external systems, translating between the core's interface and the specific technology used by the external system.
 
-### How it's implemented
-
 For User Service, it means, that the Domain layer in each bounded context, discussed above, stays independent from any external dependencies. For example, User Service can work with HTTP and GraphQL requests, but business logic stays the same, since it is encapsulated in the Domain layer, and does not depend on the type of request being made. Also, the way of storing data can be easily changed by introducing new Repositories in the Infrastructure layer, because the is no dependency on a specific way of saving data; 
 
 ## Command Query Responsibility Segregation (CQRS)
@@ -50,6 +48,53 @@ CQRS is a design pattern that separates the responsibilities of handling command
 ### How it's implemented
 
 In User Service, CQRS allows us to encapsulate behavior and reuse it in different scenarios. Commands and Queries have all the needed data for instructions, that were encapsulated, to be completed. After being dispatched, they are automatically processed by corresponding handlers.
+
+Here is a simple example of a Command, a Handler for it, and a way to dispatch it:
+```bash
+final readonly class SomeCommand implements CommandInterface
+{
+    public function __construct(public string $data)
+    {
+    }
+}
+```
+```bash
+final readonly class SomeCommandHandler implements
+    CommandHandlerInterface
+{
+    public function __construct(
+        private SomeRepositoryInterface $repository,
+    ) {
+    }
+
+    public function __invoke(SomeCommand $command): void
+    {
+        $this->repository->save($command->data);
+    }
+}
+```
+```bash
+final readonly class SomeProcessor implements ProcessorInterface
+{
+    public function __construct(      
+        private CommandBusInterface $commandBus
+    ) {
+    }
+
+    public function process(
+        mixed $data,
+        Operation $operation,
+        array $uriVariables = [],
+        array $context = []
+    ): Response {
+        $this->commandBus->dispatch(
+            new SomeCommand($data)
+        );
+
+        return new Response();
+    }
+}
+```
 
 ## Event-Driven Architecture
 
