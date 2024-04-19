@@ -44,12 +44,15 @@ Before you begin, ensure you have the following installed on your system:
 3. **Start the project**
 
    Use the make command to start the project. It will up the container, install dependencies, and run migrations to the DB.
+   **It will be better to wait a few minutes after this command executes, before moving further.**
 
    ```bash
    make start
    ```
-    
-   That's it! Now you can service is ready for work.
+     
+   As you can see, we use Make commands to manage the project. Check `Makefile` in the root directory to see all available commands.
+
+   That's it! Now the service is ready for work.
 
 
 4. **Quick start guide**
@@ -65,10 +68,10 @@ Before you begin, ensure you have the following installed on your system:
     If something goes wrong, try executing this sequence of commands:
 
    ```bash
-   make down
-   make cache-clear
    make fix-perms
+   make cache-clear
    make install
    make doctrine-migrations-migrate
-   make up
    ```
+
+Learn more about [[Developer Guide|Developer-Guide]] and [[Testing Documentation|Testing Documentation]]
