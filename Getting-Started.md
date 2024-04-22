@@ -11,6 +11,10 @@ Before you begin, ensure you have the following installed on your system:
 - Docker Compose 2.24.5+
 - Git 2.34.1+
 
+### CLI commands
+
+ As you will see, we use Make commands to manage the project. Run `make help` after setting up User Service to see a list of all available commands.
+
 ### Steps
 
 1. **Clone the Repository**
@@ -44,14 +48,13 @@ Before you begin, ensure you have the following installed on your system:
 3. **Start the project**
 
    Use the make command to start the project. It will up the container, install dependencies, and run migrations to the DB.
-   **It will be better to wait a few minutes after this command executes, before moving further.**
 
    ```bash
    make start
    ```
-     
-   As you can see, we use Make commands to manage the project. Check `Makefile` in the root directory to see all available commands.
 
+   **It will be better to wait a few minutes after this command executes, before moving further. You can run `make logs` to check the state of service**
+     
    That's it! Now the service is ready for work.
 
 
