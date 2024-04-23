@@ -116,7 +116,7 @@ This is the list of currently available Domain Events:
 
 In User Service, we use Domain Events to have a flexible way to extend our system. Domain Events can be published from the Domain layer, or even from Command or Query handlers, and then consumed by any amount of Subscribers, which gives an opportunity to easily add new functionality.
 
-Here is a simple example of an Ecent, a Subscriber for it, and a way to publish it:
+Here is a simple example of an Event, a Subscriber for it, and a way to publish it:
 
 ```bash
 final class SomeEvent extends DomainEvent
