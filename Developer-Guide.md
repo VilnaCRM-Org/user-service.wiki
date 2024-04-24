@@ -82,6 +82,14 @@ This bounded context is very thin and contains only an empty entity, to map Open
 
 ### Deptrac
 
-Deptrac is an architecture static analysis tool designed for PHP projects. It helps maintain the clean architecture of applications by ensuring that layers in the application adhere to predefined rules, preventing unwanted dependencies between them. In the context of the User Service, Deptrac is configured to enforce architectural constraints across different parts of the application, ensuring a clean separation of concerns and adherence to the project's architectural design.
+Deptrac is an architecture static analysis tool designed for PHP projects. It helps maintain the clean architecture of applications by ensuring that layers in the application adhere to predefined rules, preventing unwanted dependencies between them. 
 
+In the context of the User Service, Deptrac is configured to enforce architectural constraints across different parts of the application, ensuring a clean separation of concerns and adherence to the project's architectural design.
 
+[Here](https://github.com/VilnaCRM-Org/user-service/blob/main/deptrac.yaml) you can find our Deptrac config, which will help you to see out code structure comprehensively.
+
+Locally, you can run `make deptrac` command to see the result of the Deptrac execution, and [here](https://github.com/VilnaCRM-Org/user-service/actions/workflows/deptrac.yml?query=branch%3Amain) you can find results of last execution in GitHub CI.
+
+Learn more about [Deptrac](https://qossmic.github.io/deptrac/), and how to [configure it](https://qossmic.github.io/deptrac/#configuration).
+
+Learn more about [[Operational Documentation|Operational-Documentation]].
