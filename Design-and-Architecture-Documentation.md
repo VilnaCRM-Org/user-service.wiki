@@ -57,10 +57,10 @@ In User Service, CQRS allows us to encapsulate behavior and reuse it in differen
 All interfaces related to Commands can be found in `Shared/Domain/Bus/Command`. 
 
 This is the list of currently available Commands, which can be found in `User/Application/Command` folder:
-1. ConfirmUserCommand: Dispatched to confirm a user.
-2. RegisterUserCommand: Dispatched to register a new user.
-3. SendConfirmationEmailCommand: Dispatched to send confirmation email.
-4. UpdateUserCommand: Dispatched to update a user.
+1. **ConfirmUserCommand**: Dispatched to confirm a user.
+2. **RegisterUserCommand**: Dispatched to register a new user.
+3. **SendConfirmationEmailCommand**: Dispatched to send confirmation email.
+4. **UpdateUserCommand**: Dispatched to update a user.
 
 Also, you can find Handlers for these commands in `User/Application/CommandHandler`, and a Message Bus for them in `Shared/Infrastructure/Bus/Command`.
 
