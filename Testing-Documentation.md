@@ -10,7 +10,7 @@ Before executing tests, run `make setup-test-db`. This command will create a sep
 
 Unit tests are the foundation of our testing strategy, focusing on small, isolated parts of the application to ensure they behave as expected. We write unit tests for individual classes and methods, mocking dependencies to isolate the unit of work.
 
-Our Unit and Integration test coverage is **100%**. You can check [this](https://github.com/VilnaCRM-Org/user-service/actions/workflows/tests.yml) GitHub CI workflow to see the results of the latest Unit and Integration test execution.
+Our Unit and Integration test coverage is **100%**. You can check [this](https://github.com/VilnaCRM-Org/user-service/actions/workflows/tests.yml?query=branch%3Amain) GitHub CI workflow to see the results of the latest Unit and Integration test execution.
 
 ### Location: 
 Tests are organized under the `/tests/Unit` directory, with further categorization, similar to folders in `src`.
@@ -30,7 +30,7 @@ Run `make unit-tests` to execute unit tests.
 
 ## Integration Testing
 
-Our Unit and Integration test coverage is **100%**. You can check [this](https://github.com/VilnaCRM-Org/user-service/actions/workflows/tests.yml) GitHub CI workflow to see the results of the latest Unit and Integration test execution.
+Our Unit and Integration test coverage is **100%**. You can check [this](https://github.com/VilnaCRM-Org/user-service/actions/workflows/tests.yml?query=branch%3Amain) GitHub CI workflow to see the results of the latest Unit and Integration test execution.
 
 Integration tests assess the interaction between different parts of the application, such as database access and external services, to ensure they work together as expected. These tests are crucial for identifying issues that may not be visible through unit testing alone.
 
@@ -54,7 +54,7 @@ Run `make integration-tests` to execute the integration tests. This command ensu
 
 Mutation testing is a rigorous approach to testing that involves making small, deliberate modifications to our code (mutants) to verify that our tests can detect these changes. This method helps in evaluating the quality and effectiveness of our test suites.
 
-We have **0** escaped and uncovered mutants in User Service. You can check [this](https://github.com/VilnaCRM-Org/user-service/actions/workflows/infection.yml) GitHub CI workflow to see the results of the latest Mutation test execution.
+We have **0** escaped and uncovered mutants in User Service. You can check [this](https://github.com/VilnaCRM-Org/user-service/actions/workflows/infection.yml?query=branch%3Amain) GitHub CI workflow to see the results of the latest Mutation test execution.
 
 ### Tools
 
@@ -71,7 +71,7 @@ Load testing is a critical aspect of our application's development lifecycle, de
 
 We test each available endpoint of our service with multiple loads. For each endpoint, we have **Smoke**, **Average**, **Stress**, and **Spike** load tests. You can check [this link](https://grafana.com/docs/k6/latest/testing-guides/test-types/) for more information about them.
 
-Also, you can check [this](https://github.com/VilnaCRM-Org/user-service/actions/workflows/load-tests.yml) GitHub CI workflow to see the results of the latest Load test execution.
+Also, you can check [this](https://github.com/VilnaCRM-Org/user-service/actions/workflows/load-tests.yml?query=branch%3Amain) GitHub CI workflow to see the results of the latest Load test execution.
 
 ### Location
 
@@ -160,7 +160,7 @@ Here is an example of usage, that will execute only smoke test for this script:
 
 End-to-end (E2E) testing is a critical phase in the application development lifecycle, aimed at simulating real user scenarios to ensure the system meets external requirements and behaves as expected across the entire application. This type of testing validates the integrated components of the application in a production-like environment, from the user interface down to the database operations and network communications.
 
-We cover each possible response with a separate test. You can check [this](https://github.com/VilnaCRM-Org/user-service/actions/workflows/E2Etests.yml) GitHub CI workflow to see the results of the latest E2E test execution.
+We cover each possible response with a separate test. You can check [this](https://github.com/VilnaCRM-Org/user-service/actions/workflows/E2Etests.yml?query=branch%3Amain) GitHub CI workflow to see the results of the latest E2E test execution.
 
 ### Location: 
 
@@ -176,3 +176,5 @@ Check [this link](https://behat.org/en/latest/user_guide/writing_scenarios.html)
 
 ### Execution: 
 Run `make e2e-tests` to execute end-to-end tests.
+
+Learn more about [[Deployment and Operations|Deployment-and-Operations]].
