@@ -1,5 +1,3 @@
-# Getting Started Guide
-
 Welcome to the User Service, a modern PHP microservice for user management, including registration and authentication. This guide will help you set up the service, configure it, and quickly get started with its basic functionalities.
 
 ## Installation Instructions
