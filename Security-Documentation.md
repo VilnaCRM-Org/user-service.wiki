@@ -1,5 +1,3 @@
-# Security Documentation
-
 This document outlines the security measures and best practices implemented in the User Service project. Our goal is to maintain the highest standards of security to protect our data and operations from unauthorized access and vulnerabilities.
 
 ## Security Best Practices 
@@ -24,9 +22,12 @@ Our CI/CD pipeline incorporates several automated tools to ensure code quality a
 - **End-to-end tests** verify the application's behavior from the user's perspective, ensuring that security controls are effective.
 - **Load tests** are conducted to ensure the application can handle high traffic without compromising security.
 
-### Security in GitHub Actions
-- Our GitHub Actions workflows are designed with security in mind, ensuring that only trusted actions are used and that secrets are handled securely.
-- We perform automated security analysis to detect vulnerabilities early in the development process.
+### GitHub CI Security Checks
+
+Our CI pipeline incorporates several security checks to ensure the ongoing security of the application:
+* **Symfony Security Check:** The Symfony security check is part of our CI pipeline, ensuring that our Symfony application does not have known vulnerabilities. This check is performed by the Symfony CLI tool, which scans the project's dependencies against the Symfony security advisories database. You can check the last execution result [here](https://github.com/VilnaCRM-Org/user-service/actions/workflows/symfony.yml?query=branch%3Amain). 
+* **Dependabot:** [Dependabot](https://github.com/dependabot) is a vital tool integrated into our GitHub repository to monitor the dependencies defined in `composer.json`, 'Dockerfile', and other configuration files for known vulnerabilities. When Dependabot detects a vulnerable dependency, it automatically opens a pull request to update the dependency to a secure version, and we fix it ASAP.
+* **Snyk:** [Snyk](https://snyk.io/) is a leading security platform that helps ensure code security by identifying and fixing vulnerabilities in open-source dependencies and container images. It provides real-time scanning and alerts for vulnerabilities, allowing developers to address issues promptly to maintain the security of their applications. By integrating Snyk into CI/CD pipelines, teams can automate vulnerability checks and prioritize fixing warnings as soon as they arise, thereby minimizing the risk of security breaches.
 
 ## Reporting Security Vulnerabilities
 - Please disclose any security issues or vulnerabilities found to the maintainers privately through the [GitHub security system](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing/privately-reporting-a-security-vulnerability) and do not disclose them publicly until they have been addressed.
