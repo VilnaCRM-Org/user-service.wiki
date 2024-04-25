@@ -1,5 +1,3 @@
-# User Guide
-
 Welcome to the User Guide for User Service. This guide aims to provide you with all the necessary information to use our service and its features.
 
 ## Setting up OAuth Server
@@ -22,13 +20,58 @@ Check [this link](https://github.com/thephpleague/oauth2-server-bundle/blob/mast
 Once you've set up the OAuth server, and registered a Client, you can use redeemed credentials authentication and authorization.
 
 Here is the list of grants User Service supports:
-1. **Authorization Code:** Flow where a client application obtains an authorization code from the authorization server, which is then exchanged for an access token to access protected resources. Learn more [here](https://oauth2.thephpleague.com/authorization-server/auth-code-grant/).
-2. **Client Credentials:** Flow involves a client application directly exchanging its credentials for an access token.  Learn more [here](https://oauth2.thephpleague.com/authorization-server/client-credentials-grant/).
-3. **Password:** Flow involves a user's credentials being sent to the authorization server for authentication, resulting in the issuance of an access token directly to the client application.  Learn more [here](https://oauth2.thephpleague.com/authorization-server/resource-owner-password-credentials-grant/).
+
+#### 1. Authorization Code Grant
+
+The Authorization Code Grant flow allows a client application to obtain an authorization code from the authorization server, which is then exchanged for an access token to access protected resources.
+
+Authorization Request:
+
+```bash
+curl -X GET \
+  'https://api.example.com/authorize?response_type=code&client_id=<client_id>&redirect_uri=<redirect_uri>&scope=<scope>&state=<state>'
+```
+
+Token Request:
+
+```bash
+curl -X POST \
+  https://api.example.com/token \
+  -H 'Content-Type: application/x-www-form-urlencoded' \
+  -d 'grant_type=authorization_code&code=<authorization_code>&client_id=<client_id>&client_secret=<client_secret>&redirect_uri=<redirect_uri>'
+```
+
+Learn more [here](https://oauth2.thephpleague.com/authorization-server/auth-code-grant/).
+ 
+#### 2. Client Credentials 
+
+The Client Credentials flow involves a client application directly exchanging its credentials for an access token.
+
+```bash
+curl -X POST \
+  https://api.example.com/token \
+  -H 'Content-Type: application/x-www-form-urlencoded' \
+  -d 'grant_type=client_credentials&client_id=<client_id>&client_secret=<client_secret>'
+```
+
+Learn more [here](https://oauth2.thephpleague.com/authorization-server/client-credentials-grant/).
+
+#### 3. Password 
+
+The Password flow involves a user's credentials being sent to the authorization server for authentication, resulting in the issuance of an access token directly to the client application.
+
+```bash
+curl -X POST \
+  https://api.example.com/token \
+  -H 'Content-Type: application/x-www-form-urlencoded' \
+  -d 'grant_type=password&username=<username>&password=<password>&client_id=<client_id>&client_secret=<client_secret>'
+```
+
+Learn more [here](https://oauth2.thephpleague.com/authorization-server/resource-owner-password-credentials-grant/).
 
 ## How to use Access Tokens
 
-Once you've obtained an Access Token using one of the Grants mentioned above, you can use it to access protected resources. 
+Once you've obtained an Access Token using one of the Grants mentioned above, you can access protected resources. 
 
 ```bash
 curl -H "Authorization: Bearer YOUR_ACCESS_TOKEN" https://api.example.com/data
