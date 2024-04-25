@@ -1,5 +1,3 @@
-# Developer Guide for User Service
-
 Welcome to the developer guide for the User Service. This guide aims to provide you with all the necessary information to get started with development, including an overview of the code structure.
 
 ## Code Structure
