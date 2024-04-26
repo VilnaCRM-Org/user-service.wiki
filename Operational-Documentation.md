@@ -12,10 +12,14 @@ Bcrypt offers strong cryptographic durability, balancing between security and pe
 
 You can find our config for it [here](https://github.com/VilnaCRM-Org/user-service/blob/main/config/packages/security.yaml). 
 
+The length of Password Hashing is configurable via the `.env` file, with the `PASSWORD_HASHING_COST` value, which currently equals 16.
+
 #### Confirmation Tokens 
 
 Confirmation Tokens are used to confirm the user's email. In User Service, they are represented by hexadecimal strings, and stored in Redis for a limited time. 
 
 You can find our config for it [here](https://github.com/VilnaCRM-Org/user-service/blob/main/config/packages/cache.yaml). 
+
+The length of Confirmation Tokens is configurable via the `.env` file, with the `CONFIRMATION_TOKEN_LENGTH` value, which currently equals 10.
 
 Learn more about [[Security Documentation|Security-Documentation]]
