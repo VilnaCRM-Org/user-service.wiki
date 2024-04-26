@@ -29,14 +29,14 @@ Authorization Request:
 
 ```bash
 curl -X GET \
-  'https://api.example.com/authorize?response_type=code&client_id=<client_id>&redirect_uri=<redirect_uri>&scope=<scope>&state=<state>'
+  'https://localhost/api/oauth/authorize?response_type=code&client_id=<client_id>&redirect_uri=<redirect_uri>&scope=<scope>&state=<state>'
 ```
 
 Token Request:
 
 ```bash
 curl -X POST \
-  https://api.example.com/token \
+  https://localhost/api/oauth/token \
   -H 'Content-Type: application/x-www-form-urlencoded' \
   -d 'grant_type=authorization_code&code=<authorization_code>&client_id=<client_id>&client_secret=<client_secret>&redirect_uri=<redirect_uri>'
 ```
@@ -49,7 +49,7 @@ The Client Credentials flow involves a client application directly exchanging it
 
 ```bash
 curl -X POST \
-  https://api.example.com/token \
+  https://localhost/api/oauth/token \
   -H 'Content-Type: application/x-www-form-urlencoded' \
   -d 'grant_type=client_credentials&client_id=<client_id>&client_secret=<client_secret>'
 ```
@@ -62,7 +62,7 @@ The Password flow involves a user's credentials being sent to the authorization 
 
 ```bash
 curl -X POST \
-  https://api.example.com/token \
+  https://localhost/api/oauth/token \
   -H 'Content-Type: application/x-www-form-urlencoded' \
   -d 'grant_type=password&username=<username>&password=<password>&client_id=<client_id>&client_secret=<client_secret>'
 ```
