@@ -2,6 +2,8 @@ Welcome to the Advanced Configuration Guide for the User Service. This guide is 
 
 ## Environment Variables
 
+### Configuration
+
 The User Service utilizes environment variables for configuration to ensure that sensitive information is not hard-coded into the application. Here are the environment variables you can configure:
 - `APP_ENV`: Specifies the environment in which the application is running.
 - `APP_SECRET`: A secret key used for cryptographic purposes, such as generating CSRF tokens or signing cookies.
@@ -26,14 +28,31 @@ The User Service utilizes environment variables for configuration to ensure that
 - `OAUTH_PRIVATE_KEY`: The path to the private key used for OAuth 2.0 authentication.
 - `OAUTH_PUBLIC_KEY`: The path to the public key used for OAuth 2.0 authentication.
 - `OAUTH_PASSPHRASE`: The passphrase used to decrypt the private key.
-- `OAUTH_ENCRYPTION_KEY`: The encryption key used for encrypting data, required if using encryption.
 - `OAUTH_ENCRYPTION_KEY_TYPE`: Specifies the type of encryption key used, either "plain" or "defuse".
-- `ACCESS_TOKEN_TTL`: The time-to-live (TTL) for access tokens.
-- `REFRESH_TOKEN_TTL`: The TTL for refresh tokens.
-- `AUTH_CODE_TTL`: The TTL for authorization codes.
-- `JWT_TOKEN_TTL`: The time-to-live (TTL) for JWT tokens.
+- `OAUTH_ENCRYPTION_KEY`: Required if `OAUTH_ENCRYPTION_KEY_TYPE` was set to "defuse". Learn more [here](https://oauth2.thephpleague.com/installation/#string-password).
+- `ACCESS_TOKEN_TTL`: The TTL for access tokens. Learn more [here](http://php.net/manual/en/dateinterval.construct.php#refsect1-dateinterval.construct-parameters).
+- `REFRESH_TOKEN_TTL`: The TTL for refresh tokens. Learn more [here](http://php.net/manual/en/dateinterval.construct.php#refsect1-dateinterval.construct-parameters).
+- `AUTH_CODE_TTL`: The TTL for authorization codes. Learn more [here](http://php.net/manual/en/dateinterval.construct.php#refsect1-dateinterval.construct-parameters7).
+- `JWT_TOKEN_TTL`: The TTL for JWT tokens.
 - `PASSWORD_HASHING_COST`: The cost factor for the bcrypt password hashing algorithm.
 - `CORS_ALLOW_ORIGIN`: The regular expression defining the allowed origins for Cross-Origin Resource Sharing (CORS).
+
+Learn more about [Symfony Environment Valiables](https://symfony.com/doc/current/configuration.html#configuring-environment-variables-in-env-files)
+
+### Managing different environments
+
+You can use `.env.test` and `.env.prod` to override variables for other environments.
+
+- **`.env.test`**: Contains environment variables for the testing environment. Use this file to set configurations that should only apply when running tests, such as database connections, API endpoints, and service credentials that are different from your production settings.
+
+- **`.env.prod`**: Holds environment variables for the production environment. This file should include configurations for your live application, such as database URLs, third-party API keys, and any other variables that your application needs to run in production.
+
+#### Best Practices
+
+1. Never commit your `.env.prod` file to version control. This file will likely contain sensitive information that should not be exposed publicly.
+
+2. While your `.env.prod` file should not be committed to version control, your `.env.test` file can be if it does not contain sensitive information. This helps maintain consistency across testing environments.
+
 
 ## Configuring Load Tests
 
@@ -89,6 +108,7 @@ Each endpoint testing config has some common settings. Here is their breakdown:
     - `rise`: The duration of the spike ramp-up phase (in seconds).
     - `fall`: The duration of the spike ramp-down phase (in seconds).
 
+Learn more about [Load testing with K6](https://grafana.com/docs/k6/latest/javascript-api/k6/)
 
 ### OAuth Endpoint settings
 
@@ -98,5 +118,7 @@ OAuth testing authentication endpoint requires additional settings, such as OAut
 - `clientSecret`: Specifies the secret key used for authentication by the OAuth client.
 - `clientID`: Specifies the client identifier assigned by the authorization server.
 - `clientRedirectUri`: Specifies the URI to which the authorization server will redirect the user after authorization.
+
+Learn more about [OAuth Server Bundle](https://oauth2.thephpleague.com/).
 
 Learn more about [[Community and Support|Community-and-Support]].
