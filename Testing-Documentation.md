@@ -175,4 +175,4 @@ Check [this link](https://behat.org/en/latest/user_guide/writing_scenarios.html)
 ### Execution: 
 Run `make e2e-tests` to execute end-to-end tests.
 
-Learn more about [[Deployment and Operations|Deployment-and-Operations]].
+Learn more about [[Advanced Configuration Guide|Advanced-Configuration-Guide]].
