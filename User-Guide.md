@@ -7,8 +7,7 @@ We utilize OAuth to handle the authentication and authorization of users, and fo
 To do it, navigate to the project's root directory and run this sequence of commands:
 
 ```bash
-make sh
-bin/console league:oauth2-server:create-client <name>
+make CLIENT_NAME=<name> create-oauth-client
 ```
 
 You'll receive Client Identifier and Client Secret, which will be used for further authentication and authorization.
