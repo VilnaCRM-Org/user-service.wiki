@@ -50,4 +50,4 @@ To maintain a high standard of code quality, User Service includes:
 
 ![structurizr-1-Components_All (1)](https://github.com/VilnaCRM-Org/user-service/assets/81823080/e4feb1bc-5549-4bff-90d4-d898a6de2ca9)
 
-Learn more about [[Getting Started|Getting-Started]] and [[Design and Architecture Documentation|Design-and-Architecture-Documentation]]
+Learn more about [[Getting Started|Getting-Started]].
