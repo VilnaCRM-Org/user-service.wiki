@@ -9,10 +9,6 @@ There are many ways to contribute to our project, from writing code and document
 - **GitHub Issues**: For reporting bugs or requesting new features, please use our [GitHub Issues](https://github.com/vilnacrm-org/user-service/issues).
 - **Pull Requests**: If you've made improvements to our project, open a [pull request](https://github.com/vilnacrm-org/user-service/pulls) to contribute your changes to the project.
 
-## Community Forums
-
-TBD
-
 ## Reporting Issues
 
 If you encounter a security issue, please report it responsibly. Check our [Security Policy](https://github.com/VilnaCRM-Org/user-service/blob/main/SECURITY.md) for more details on how to report security vulnerabilities.
