@@ -75,4 +75,4 @@ Before you begin, ensure you have the following installed on your system:
    make doctrine-migrations-migrate
    ```
 
-Learn more about [[Developer Guide|Developer-Guide]] and [[Testing Documentation|Testing Documentation]]
+Learn more about [[Design and Architecture Documentation|Design-and-Architecture-Documentation]].
