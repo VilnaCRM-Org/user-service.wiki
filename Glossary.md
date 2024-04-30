@@ -2,7 +2,7 @@ This glossary page aims to explain the naming conventions used for classes withi
 
 ## General Naming Conventions
 
-- **Aggregate**: Suffix used to denote classes that are aggregates in the domain-driven design context. Aggregates are clusters of domain objects that can be treated as a single unit. Example: `ConfirmationEmailAggregate`.
+- **Aggregate**: Suffix is used to denote classes aggregated in the domain-driven design context. Aggregates are clusters of domain objects that can be treated as a single unit. Example: `ConfirmationEmailAggregate`.
 
 - **Entity**: Indicates classes that have a distinct identity that runs through time and different states. Entities within our domain model are named to reflect their role in the business domain. Example: `User`.
 
@@ -26,8 +26,20 @@ This glossary page aims to explain the naming conventions used for classes withi
 
 - **Command**: Suffix used to denote classes that represent an action or operation to be performed. Commands are simple DTOs that carry the data necessary for the action. Example: `RegisterUserCommand`.
 
-- **DTO**: Suffix for classes that are used to transfer data between processes or layers of the application. They are often used as input for commands. Example: `UserRegistrationDTO`.
+- **DTO**: Suffix for classes that transfer data between processes or layers of the application. They are often used as input for commands. Example: `UserRegistrationDTO`.
 
-This glossary will be updated as the project evolves. If you encounter a term or class naming convention that you believe should be included here, please [open an issue](https://github.com/vilnacrm-org/user-service/issues/new) to suggest it.
+## Ubiquitous Language
+
+In software development, a shared vocabulary known as the "ubiquitous language" ensures clear communication between technical and non-technical stakeholders. It streamlines collaboration, minimizes misunderstandings, and aligns software solutions with business needs.
+
+Here is a breakdown of the meaning of our classes from the Domain layer:
+
+- **ConfirmationEmail:** represents the process and data involved in sending a confirmation email to a user.
+
+- **ConfirmationToken:** represents a token to confirm a user's email address.
+
+- **User:** represents a user in the system.
+
+This glossary will be updated as the project evolves. If you encounter a term or class naming convention you believe should be included here, please [open an issue](https://github.com/vilnacrm-org/user-service/issues/new) to suggest it.
 
 Learn more about [[Versioning and Change Management|Versioning-and-Change-Management]].
