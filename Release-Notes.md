@@ -10,7 +10,7 @@ Check out [Milestones](https://github.com/VilnaCRM-Org/user-service/milestones),
 
 ## Best Practices
 
-- **Clear Communication**: All changes, especially deprecations and breaking changes, are clearly communicated in the project's documentation and release notes.
+- **Clear Communication**: All changes, especially deprecations and breaking changes, are communicated in the project's documentation and release notes.
 - **Gradual Deprecation**: We aim to make transitions as smooth as possible by providing clear migration paths and ample notice for deprecated features.
 - **Community Feedback**: We value community feedback and consider it when planning deprecations and introducing new features.
 
