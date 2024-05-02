@@ -34,11 +34,34 @@ In software development, a shared vocabulary known as the "ubiquitous language" 
 
 Here is a breakdown of the meaning of our classes from the Domain layer:
 
+### Aggregate 
+
 - **ConfirmationEmail:** represents the process and data involved in sending a confirmation email to a user.
+
+### Entity
 
 - **ConfirmationToken:** represents a token to confirm a user's email address.
 
 - **User:** represents a user in the system.
+
+### Event
+
+- **ConfirmationEmailSentEvent**: Published after the call of the `send()` function from the `ConfirmationEmail` aggregate.
+- **EmailChangedEvent**: Published after the user's email is changed.
+- **PasswordChangedEvent**: Published after the user's password is changed.
+- **UserConfirmedEvent**: Published after the user is confirmed.
+- **UserRegisteredEvent**: Published after the user is registered.
+
+### Exception
+
+- **InvalidPasswordException:** Thown, when the old password is invalid during user update.
+- **TokenNotFoundException:** Thown, when Confirmation Token does not exist or has been expired.
+- **UserNotFoundException:** Thown, when User was not found.
+- **UserTimedOutException:** Thown, when User was timed out for too many confirmation attempts.
+
+### ValueObject
+
+- **UserUpdate:** Used to transfer user update data among different layers.
 
 This glossary will be updated as the project evolves. If you encounter a term or class naming convention you believe should be included here, please [open an issue](https://github.com/vilnacrm-org/user-service/issues/new) to suggest it.
 
