@@ -120,6 +120,12 @@ OAuth testing authentication endpoint requires additional settings, such as OAut
 - `clientID`: Specifies the client identifier assigned by the authorization server.
 - `clientRedirectUri`: Specifies the URI to which the authorization server will redirect the user after authorization.
 
+### Collection testing settings
+
+Testing of endpoints that return collection requires additional settings, such as a number of users to get with each request: 
+
+- `usersToGetInOneRequest`: Amount of users to retrieve with each request.
+
 Learn more about [OAuth Server Bundle](https://oauth2.thephpleague.com/).
 
 Learn more about [[Community and Support|Community-and-Support]].
