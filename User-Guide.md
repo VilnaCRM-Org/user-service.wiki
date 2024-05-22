@@ -1,5 +1,9 @@
 Welcome to the User Guide for User Service. This guide aims to provide you with all the necessary information to use our service and its features.
 
+## Localization
+
+We support two languages: English and Ukrainian. The default language is English, but you can easily change it by passing the `Accept-Language` header with either `en` or `uk` values. This will adjust the language of the messages and errors you receive from the User Service.
+
 ## Setting up OAuth Server
 
 We utilize OAuth to handle the authentication and authorization of users, and for it to function properly, you have to register an OAuth client in User Service.
