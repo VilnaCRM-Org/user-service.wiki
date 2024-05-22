@@ -13,6 +13,7 @@ The User Service utilizes environment variables for configuration to ensure that
 - `DB_NAME`: The name of the MySQL database.
 - `DB_PORT`: The port on which the MySQL database is running.
 - `DATABASE_URL`: The URL for connecting to the MySQL database, including the username, password, host, port, and database name.
+- `BATCH_SIZE`: The size of a batch for bulk inserts to a database.
 - `REDIS_PORT`: The port on which the Redis server is running.
 - `REDIS_URL`: The URL for connecting to the Redis server.
 - `STRUCTURIZR_PORT`: The port on which Structurizr is running.
