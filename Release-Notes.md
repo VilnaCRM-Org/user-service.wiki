@@ -14,7 +14,7 @@ We have automated our release process using conventional commits and GitHub Acti
 
 ### Conventional Commits
 
-The conventional commits specification provides a standardized way of writing commit messages. Each commit message includes a type and a description. This standardization allows tools to parse the commit history and generate release notes, version numbers, and changelogs automatically.
+The [conventional commits specification](https://www.conventionalcommits.org/en/v1.0.0/) provides a standardized way of writing commit messages. Each commit message includes a type and a description. This standardization allows tools to parse the commit history and generate release notes, version numbers, and changelogs automatically.
 
 Types of Commits:
 * feat: A new feature.
@@ -36,6 +36,6 @@ Release Workflow:
 - **Clear Communication**: All changes, especially deprecations and breaking changes, are communicated in the project's documentation and release notes.
 - **Gradual Deprecation**: We aim to make transitions as smooth as possible by providing clear migration paths and ample notice for deprecated features.
 - **Community Feedback**: We value community feedback and consider it when planning deprecations and introducing new features.
-- **Consistent Commit** Messages: By adhering to the conventional commits specification, we ensure that commit messages are clear, consistent, and informative. This practice facilitates automated release processes and helps maintain a clean project history.
+- **Consistent Commit Messages**: By adhering to the conventional commits specification, we ensure that commit messages are clear, consistent, and informative. This practice facilitates automated release processes and helps maintain a clean project history.
 
 By adhering to these policies and practices, we strive to maintain a robust, stable, and forward-looking project that meets the needs of our users and contributors.
