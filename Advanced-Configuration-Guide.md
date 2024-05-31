@@ -66,8 +66,6 @@ First of all, there are settings common for each testing script. Here is their b
 - `apiHost`: Specifies the hostname for the API to make requests to.
 - `mailCatcherPort`: Specifies the port number for MailCatcher, to retrieve confirmation tokens.
 - `batchSize`: Specifies the batch size, used for inserted users before script execution.
-- `autoDetermineUsersToInsert`: A boolean flag indicating whether the tests should automatically determine the number of users to insert.
-- `usersToInsert`: Specifies the number of users to insert, if `autoDetermineUsersToInsert` was set to `false`.
 - `delayBetweenScenarios`: Specifies the delay (in seconds) between scenarios execution.
 - `gettingEmailMaxRetries`: Specifies the maximum number of retries for getting emails. Used in scenarios that access emails sent to users, and required to level out email delivery time.
 
@@ -125,6 +123,12 @@ OAuth testing authentication endpoint requires additional settings, such as OAut
 Testing of endpoints that return collection requires additional settings, such as a number of users to get with each request: 
 
 - `usersToGetInOneRequest`: Amount of users to retrieve with each request.
+
+### Create user batch settings
+
+User batch endpoint testing requires additional settings, such as the size of the user's batch to be sent with each request: 
+
+- `batchSize`: Specifies the batch size, used for each request.
 
 Learn more about [OAuth Server Bundle](https://oauth2.thephpleague.com/).
 
