@@ -1,13 +1,19 @@
-Welcome to the **Performance and Optimization** GitHub page, dedicated to showcasing our comprehensive approach to enhancing the efficiency and speed of our User Service application. Our goal is to share insights, methodologies, and results from rigorous testing and optimization processes to help developers achieve peak performance in their own applications.
+Welcome to the **Performance and Optimization** GitHub page, which is dedicated to showcasing our comprehensive approach to enhancing the efficiency and speed of our User Service application. Our goal is to share insights, methodologies, and results from rigorous testing and optimization processes to help developers achieve peak performance in their own applications.
 
 ## Testing Environment
 
-To ensure our User Service is optimized for high performance, we conducted extensive tests using a variety of hardware components. This allowed us to identify bottlenecks, optimize code, and achieve significant performance improvements. Below are the details of the hardware components used in our testing environment:
+To ensure our User Service is optimized for high performance, we conducted extensive tests using a variety of hardware components. This allowed us to identify bottlenecks, optimize code, and achieve significant performance improvements. Below are the details of the hardware and software components used in our testing environment:
 
 ### Server Specifications:
 - **CPU:** AMD Ryzen 7 7700X (8 cores, 16 threads, 4.5 GHz)
 - **Memory:** 32 GB DDR5 RAM
 - **Storage:** 1 TB NVMe SSD
+
+### Software Specifications:
+- **Operating System:** Ubuntu 24.04 LTS
+- **User Service Version:** 1.0.0
+- **Database:** MariaDB 11.4
+- **Load Testing Tools:** Grafana K6
 
 ## Benchmarks 
 
@@ -22,20 +28,12 @@ To thoroughly evaluate the performance of our User Service under various conditi
 - **Plateau duration:**  The time period over which the load is holding the peak load. This helps to monitor the system's ability to handle the constant load gracefully.
 - **Fall duration:**  The time period over which the load is gradually decreased back to zero from the peak load. This helps to monitor the system's ability to gracefully handle the reduction in load and ensure there are no residual issues.
 
-
-Explanation of load test settings:
-* **Requests per second(rps)**:  
-* **Virtual users**:  
-* **Rise duration**:  
-* **Fall duration**:  
-* **Fallduration**:  
-
 ### REST API
 - [Get User](#Get-User)
 - [Get User Collection](#Get-User-Collection)
 - [Create User](#Create-User)
 - [Create User Batch](#Create-User-Batch)
-- [Confirm-User](#Confirm-User)
+- [Confirm User](#Confirm-User)
 - [Replace User](#Replace-User)
 - [Update User](#Update-User)
 - [Delete User](#Delete-User)
@@ -46,7 +44,7 @@ Explanation of load test settings:
 - [Get User](#GraphQL-Get-User)
 - [Get User Collection](#GraphQL-Get-User-Collection)
 - [Create User](#GraphQL-Create-User)
-- [Confirm-User](#GraphQL-Confirm-User)
+- [Confirm User](#GraphQL-Confirm-User)
 - [Update User](#GraphQL-Update-User)
 - [Delete User](#GraphQL-Delete-User)
 - [Resend Confirmation Email To User](#GraphQL-Resend-Confirmation-Email-To-User)
