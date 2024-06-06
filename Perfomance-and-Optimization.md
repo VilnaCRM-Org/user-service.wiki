@@ -167,8 +167,10 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | URI                                             | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
 |-------------------------------------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
-| /api/users/{id}/resend-confirmation-email       | POST        | 150        |           | 150           | 5s            | 20s              | 5s            |       |  
+| /api/users/{id}/resend-confirmation-email       | POST        | 150        | 7.5       | 150           | 5s            | 20s              | 5s            | 19s   |  
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/605ddbe0-7e74-4d9b-a8f9-70a461011528)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/4697bb98-b4cc-41d0-a7ca-250d4b046120)
 
 [Go back to navigation](#Stress-testing)
 
@@ -176,8 +178,10 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | URI                    | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
 |------------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
-| /api/oauth/token       | POST        | 150        |           | 150           | 5s            | 20s              | 5s            |       | 
+| /api/oauth/token       | POST        | 150        |  124      | 150           | 5s            | 20s              | 5s            | 14ms  | 
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/f433e662-f6c7-4ee1-bcd8-96f58af85052)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/706ab936-e8cf-4685-bc16-855d877d6503)
 
 [Go back to navigation](#Stress-testing)
 
