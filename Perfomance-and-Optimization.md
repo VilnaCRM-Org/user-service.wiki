@@ -189,7 +189,10 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
 |------------|-----------|---------------|---------------|------------------|---------------|-------|
-| 300        |           | 300           | 5s            | 20s              | 5s            |       | 
+| 300        | 234       | 300           | 5s            | 20s              | 5s            | 14ms  | 
+
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/9dd001fb-6aab-4fee-89d3-f1712001b852)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/33210493-ee5f-495e-be1d-7421264687ee)
 
 [Go back to navigation](#Stress-testing)
 
@@ -197,8 +200,10 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | Users retrieved with each request| P(99) |                          
 |------------|-----------|---------------|---------------|------------------|---------------|----------------------------------|-------|
-| 300        |           | 300           | 5s            | 20s              | 5s            |                         50       |       |
+| 300        | 234       | 300           | 5s            | 20s              | 5s            | 50                               | 22ms  |
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/bf1679ee-6ae5-4221-9bc9-db29c84b9c9b)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/d0d3d6ac-819a-4dfd-86a3-e6ff94e49106)
 
 [Go back to navigation](#Stress-testing)
 
@@ -206,8 +211,10 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
 |------------|-----------|---------------|---------------|------------------|---------------|-------|
-| 100        |           | 100           | 5s            | 20s              | 5s            |       | 
+| 100        | 7.5       | 100           | 5s            | 20s              | 5s            | 13s   | 
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/9724934b-74a1-43ed-ba54-54b16c93cf7c)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/100229e0-1b51-4984-b5fc-0a80bcf23b00)
 
 [Go back to navigation](#Stress-testing)
 
@@ -215,9 +222,10 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
 |------------|-----------|---------------|---------------|------------------|---------------|-------|
-| 150        |           | 150           | 5s            | 20s              | 5s            |       |
+| 150        | 29        | 150           | 5s            | 20s              | 5s            | 17s   |
 
-
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/e2c4c71c-52da-4ee4-86b8-66f9465c7edd)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/2660ad2f-11ca-4f54-aa99-a6916042b3f0)
 
 [Go back to navigation](#Stress-testing)
 
@@ -225,8 +233,10 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
 |------------|-----------|---------------|---------------|------------------|---------------|-------|
-| 150        |           | 150           | 5s            | 20s              | 5s            |       |
+| 150        | 7.5       | 150           | 5s            | 20s              | 5s            | 19s   |
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/91dc91f9-bc2e-4bb1-8706-26d05dfadc01)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/1a0a339e-844f-4ab2-a2fe-d6fc94cb0099)
 
 [Go back to navigation](#Stress-testing)
 
@@ -234,7 +244,10 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
 |------------|-----------|---------------|---------------|------------------|---------------|-------|
-| 150        |           | 150           | 5s            | 20s              | 5s            |       |
+| 150        | 123       | 150           | 5s            | 20s              | 5s            | 14ms  |
+
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/74392904-8b84-49a5-a21a-b7ed372e69a4)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/ed7e14d5-0556-4004-8faf-3f799c41565a)
 
 
 [Go back to navigation](#Stress-testing)
@@ -243,18 +256,13 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
 |------------|-----------|---------------|---------------|------------------|---------------|-------|
-| 150        |           | 150           | 5s            | 20s              | 5s            |       |
+| 150        |  7.5      | 150           | 5s            | 20s              | 5s            | 19s   |
+
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/6e924bef-3ae4-47df-a01c-74828eb3971d)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/66ed3594-d21b-4b8f-a4a7-2dd4d11708da)
 
 
 [Go back to navigation](#Stress-testing)
-
-
-
-
-
-
-
-
 
 ### Get User Spike Test
 
