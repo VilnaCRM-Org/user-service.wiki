@@ -123,9 +123,10 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
 |-----------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
-| /api/users/confirm    | PATCH       | 150        |           | 150           | 5s            | 20s              | 5s            |       |  
+| /api/users/confirm    | PATCH       | 150        | 1.7       | 150           | 5s            | 20s              | 5s            | 36s   |  
 
-
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/fbe79976-ff24-4b28-b954-0762210a7678)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/f12a247d-2903-4654-819d-35e332df1e17)
 
 [Go back to navigation](#Stress-testing)
 
@@ -133,8 +134,10 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
 |-----------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
-| /api/users/{id}       | PUT         | 150        |           | 150           | 5s            | 20s              | 5s            |       |  
+| /api/users/{id}       | PUT         | 150        | 7.5       | 150           | 5s            | 20s              | 5s            | 19s   |  
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/f58311ca-5d49-40df-b620-57119f8f1832)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/91c5471f-b2cd-4228-a8e9-f11749fe350a)
 
 [Go back to navigation](#Stress-testing)
 
@@ -142,8 +145,10 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
 |-----------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
-| /api/users/{id}       | PATCH       | 150        |           | 150           | 5s            | 20s              | 5s            |       |  
+| /api/users/{id}       | PATCH       | 150        | 7.5       | 150           | 5s            | 20s              | 5s            | 20s   |  
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/4fa5c7f1-1286-4945-8744-ba1c88c67dcb)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/ea87014d-2fb4-4b2d-a814-509ae45630b1)
 
 [Go back to navigation](#Stress-testing)
 
@@ -151,8 +156,10 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
 |-----------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
-| /api/users/{id}       | DELETE      | 150        |           | 150           | 5s            | 20s              | 5s            |       |  
+| /api/users/{id}       | DELETE      | 150        | 122       | 150           | 5s            | 20s              | 5s            | 14ms  |  
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/41b3f897-b2a6-4954-9d02-3cb540740ee6)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/ebfff0da-e73f-49c8-b660-7f600286037f)
 
 [Go back to navigation](#Stress-testing)
 
