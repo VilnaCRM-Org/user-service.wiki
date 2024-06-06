@@ -266,19 +266,23 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 ### Get User Spike Test
 
-| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
-|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
-| /api/users/{id}       | GET         | 300        |           | 300           | 5s            | 5s            |       |
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|----------------|----------------|-------|
+| /api/users/{id}       | GET         | 300        | 184       | 300           | 10s            | 10s            | 27ms  |
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/1196f4bf-c1a1-4b58-88b1-162f2e9a6c59)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/1bfd5306-36d5-492a-89c0-e0eb7e233e27)
 
 [Go back to navigation](#Spike-testing)
 
 ### Get User Collection Spike Test
 
-| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | Users retrieved with each request| P(99) |                        
-|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|----------------------------------|-------|
-| /api/users/           | GET         | 300        |           | 300           | 5s            | 5s            |                         50       |       |
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | Users retrieved with each request| P(99) |                        
+|-----------------------|-------------|------------|-----------|---------------|----------------|----------------|----------------------------------|-------|
+| /api/users/           | GET         | 300        | 188       | 300           | 10s            | 10s            |                         50       | 14ms  |
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/06114806-e0ef-419c-9c12-59f293e5d108)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/2ef6f588-afb4-4b2e-820a-8514ec4df099)
 
 [Go back to navigation](#Spike-testing)
 
@@ -286,106 +290,121 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 | URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
 |-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
-| /api/users            | POST        | 100        |           | 100           | 5s            | 5s            |       |   
+| /api/users            | POST        | 100        | 7.5       | 100           | 5s            | 5s            | 25s   |   
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/7d433326-e1aa-4bd2-a040-fc0d2c123ff6)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/5034039b-9dcb-4ca8-af7a-272426c1a109)
 
 [Go back to navigation](#Spike-testing)
 
 ### Create User Batch Spike Test
 
-| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                           
-|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
-| /api/users/batch      | POST        | 100        |           | 100           | 5s            | 5s            |       |  
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                           
+|-----------------------|-------------|------------|-----------|---------------|----------------|----------------|-------|
+| /api/users/batch      | POST        | 100        | 7.4       | 100           | 10s            | 10s            | 26s   | 
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/cac14e7e-57c2-4d89-ab84-f2353a22e261)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/ca51eabd-af0c-46ae-95e9-d9f9c5e65b3c)
 
 [Go back to navigation](#Spike-testing)
 
 ### Confirm User Spike Test
 
-| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
-|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
-| /api/users/confirm    | PATCH       | 150        |           | 150           | 5s            | 5s            |       |  
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|----------------|----------------|-------|
+| /api/users/confirm    | PATCH       | 150        | 1.4       | 150           | 10s            | 10s            | 47s   |
 
-
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/b1665f85-1c2c-46dd-a3b8-8c47fb084362)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/420ebcd5-9a2f-4d54-a004-717e2e50494e)
 
 [Go back to navigation](#Spike-testing)
 
 ### Replace User Spike Test
 
-| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
-|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
-| /api/users/{id}       | PUT         | 150        |           | 150           | 5s            | 5s            |       |  
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|----------------|----------------|-------|
+| /api/users/{id}       | PUT         | 150        | 7.5       | 150           | 10s            | 10s            | 25s   |
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/81529383-b8fd-4e84-9983-fc9b9139b206)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/3fbe7a90-f033-4a36-92a2-07b623948f9e)
 
 [Go back to navigation](#Spike-testing)
 
 ### Update User Spike Test
 
-| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
-|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
-| /api/users/{id}       | PATCH       | 150        |           | 150           | 5s            | 5s            |       |  
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|----------------|----------------|-------|
+| /api/users/{id}       | PATCH       | 150        | 7.5       | 150           | 10s            | 10s            | 25s   |
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/5dace92e-e50f-4a03-a52b-896e43a6192d)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/99f09c5c-4faf-40ce-a8a7-ebc79e357587)
 
 [Go back to navigation](#Spike-testing)
 
 ### Delete User Spike Test
 
-| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
-|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
-| /api/users/{id}       | DELETE      | 150        |           | 150           | 5s            | 5s            |       |  
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|----------------|----------------|-------|
+| /api/users/{id}       | DELETE      | 150        | 183       | 150           | 10s            | 10s            | 39ms  | 
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/4c509ec2-01ad-45ed-a4f7-3a3c1a9c4a13)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/5203a4c0-0db4-4069-870a-4f9b761a3e51)
 
 [Go back to navigation](#Spike-testing)
 
 ### Resend Confirmation Email To User Spike Test
 
-| URI                                             | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
-|-------------------------------------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
-| /api/users/{id}/resend-confirmation-email       | POST        | 150        |           | 150           | 5s            | 5s            |       |  
+| URI                                             | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|-------------------------------------------------|-------------|------------|-----------|---------------|----------------|----------------|-------|
+| /api/users/{id}/resend-confirmation-email       | POST        | 150        | 7.5       | 150           | 10s            | 10s            | 25s   |  
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/31ffecb8-0ea4-495f-ab6b-c52f294aca99)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/79726240-7516-4dca-ac9c-dae11639aed3)
 
 [Go back to navigation](#Spike-testing)
 
 ### OAuth Spike Test
 
-| URI                    | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
-|------------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
-| /api/oauth/token       | POST        | 150        |           | 150           | 5s            | 5s            |       | 
+| URI                    | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|------------------------|-------------|------------|-----------|---------------|----------------|----------------|-------|
+| /api/oauth/token       | POST        | 150        | 199       | 150           | 10s            | 10s            | 16ms  |
 
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/a3133744-d8ef-42ad-8ba9-e1708cfec361)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/e6e42db1-280e-4ebe-876f-4a1d6a749efa)
 
 [Go back to navigation](#Spike-testing)
 
 ### GraphQL Get User Spike Test
 
-| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
-|------------|-----------|---------------|---------------|---------------|-------|
-| 300        |           | 300           | 5s            | 5s            |       | 
+| Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|------------|-----------|---------------|----------------|----------------|-------|
+| 300        |           | 300           | 10s            | 10s            |       |
 
 [Go back to navigation](#Spike-testing)
 
 ### GraphQL Get User Collection Spike Test
 
-| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | Users retrieved with each request| P(99) |                          
-|------------|-----------|---------------|---------------|---------------|----------------------------------|-------|
-| 300        |           | 300           | 5s            | 5s            |                         50       |       |
+| Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | Users retrieved with each request| P(99) |                          
+|------------|-----------|---------------|----------------|----------------|----------------------------------|-------|
+| 300        |           | 300           | 10s            | 10s            |                         50       |       |
 
 
 [Go back to navigation](#Spike-testing)
 
 ### GraphQL Create User Spike Test
 
-| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
-|------------|-----------|---------------|---------------|---------------|-------|
-| 100        |           | 100           | 5s            | 5s            |       | 
+| Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|------------|-----------|---------------|----------------|----------------|-------|
+| 100        |           | 100           | 10s            | 10s            |       |
 
 
 [Go back to navigation](#Spike-testing)
 
 ### GraphQL Confirm User Spike Test
 
-| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
-|------------|-----------|---------------|---------------|---------------|-------|
-| 150        |           | 150           | 5s            | 5s            |       |
+| Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|------------|-----------|---------------|----------------|----------------|-------|
+| 150        |           | 150           | 10s            | 10s            |       |
 
 
 
@@ -393,27 +412,27 @@ To thoroughly evaluate the performance of our User Service under various conditi
 
 ### GraphQL Update User Spike Test
 
-| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
-|------------|-----------|---------------|---------------|---------------|-------|
-| 150        |           | 150           | 5s            | 5s            |       |
+| Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|------------|-----------|---------------|----------------|----------------|-------|
+| 150        |           | 150           | 10s            | 10s            |       |
 
 
 [Go back to navigation](#Spike-testing)
 
 ### GraphQL Delete User Spike Test
 
-| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
-|------------|-----------|---------------|---------------|---------------|-------|
-| 150        |           | 150           | 5s            | 5s            |       |
+| Target RPS | Real RPS  | Virtual Users | Rise Duration   Fall Duration  | P(99) |                          
+|------------|-----------|---------------|----------------|----------------|-------|
+| 150        |           | 150           | 10s            | 10s            |       |
 
 
 [Go back to navigation](#Spike-testing)
 
 ### GraphQL Resend Confirmation Email To User Spike Test
 
-| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
-|------------|-----------|---------------|---------------|---------------|-------|
-| 150        |           | 150           | 5s            | 5s            |       |
+| Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|------------|-----------|---------------|----------------|----------------|-------|
+| 150        |           | 150           | 10s            | 10s            |       |
 
 
 [Go back to navigation](#Spike-testing)
