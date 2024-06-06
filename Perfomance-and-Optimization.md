@@ -28,213 +28,370 @@ To thoroughly evaluate the performance of our User Service under various conditi
 - **Plateau duration:**  The time period over which the load is holding the peak load. This helps to monitor the system's ability to handle the constant load gracefully.
 - **Fall duration:**  The time period over which the load is gradually decreased back to zero from the peak load. This helps to monitor the system's ability to gracefully handle the reduction in load and ensure there are no residual issues.
 
-### REST API
-- [Get User](#Get-User)
-- [Get User Collection](#Get-User-Collection)
-- [Create User](#Create-User)
-- [Create User Batch](#Create-User-Batch)
-- [Confirm User](#Confirm-User)
-- [Replace User](#Replace-User)
-- [Update User](#Update-User)
-- [Delete User](#Delete-User)
-- [Resend Confirmation Email To User](#Resend-Confirmation-Email-To-User)
-- [OAuth](#OAuth)
+### Stress testing
 
-### GraphQL
-- [Get User](#GraphQL-Get-User)
-- [Get User Collection](#GraphQL-Get-User-Collection)
-- [Create User](#GraphQL-Create-User)
-- [Confirm User](#GraphQL-Confirm-User)
-- [Update User](#GraphQL-Update-User)
-- [Delete User](#GraphQL-Delete-User)
-- [Resend Confirmation Email To User](#GraphQL-Resend-Confirmation-Email-To-User)
+#### REST API
+- [Get User](#Get-User-Stress-Test)
+- [Get User Collection](#Get-User-Stress-Test)
+- [Create User](#Create-User-Stress-Test)
+- [Create User Batch](#Create-User-Batch-Stress-Test)
+- [Confirm User](#Confirm-User-Stress-Test)
+- [Replace User](#Replace-User-Stress-Test)
+- [Update User](#Update-User-Stress-Test)
+- [Delete User](#Delete-User-Stress-Test)
+- [Resend Confirmation Email To User](#Resend-Confirmation-Email-To-User-Stress-Test)
+- [OAuth](#OAuth-Stress-Test)
 
-### Get User
+#### GraphQL
+- [Get User](#GraphQL-Get-User-Stress-Test)
+- [Get User Collection](#GraphQL-Get-User-Collection-Stress-Test)
+- [Create User](#GraphQL-Create-User-Stress-Test)
+- [Confirm User](#GraphQL-Confirm-User-Stress-Test)
+- [Update User](#GraphQL-Update-User-Stress-Test)
+- [Delete User](#GraphQL-Delete-User-Stress-Test)
+- [Resend Confirmation Email To User](#GraphQL-Resend-Confirmation-Email-To-User-Stress-Test)
 
-| URI                   | HTTP Method | Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|-----------------------|-------------|------------|---------------|---------------|------------------|---------------|
-| /api/users/{id}       | GET         | 300        | 300           | 5s            | 20s              | 5s            |     
+### Spike testing
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/d7cbe99b-0bc8-463b-8dcc-9522d454f858)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/c19d3538-f5b2-4dce-9a86-5551acdb094c)
+#### REST API
+- [Get User](#Get-User-Spike-Test)
+- [Get User Collection](#Get-User-Spike-Test)
+- [Create User](#Create-User-Spike-Test)
+- [Create User Batch](#Create-User-Batch-Spike-Test)
+- [Confirm User](#Confirm-User-Spike-Test)
+- [Replace User](#Replace-User-Spike-Test)
+- [Update User](#Update-User-Spike-Test)
+- [Delete User](#Delete-User-Spike-Test)
+- [Resend Confirmation Email To User](#Resend-Confirmation-Email-To-User-Spike-Test)
+- [OAuth](#OAuth-Spike-Test)
 
-[Go back to navigation](#REST-API)
+#### GraphQL
+- [Get User](#GraphQL-Get-User-Spike-Test)
+- [Get User Collection](#GraphQL-Get-User-Collection-Spike-Test)
+- [Create User](#GraphQL-Create-User-Spike-Test)
+- [Confirm User](#GraphQL-Confirm-User-Spike-Test)
+- [Update User](#GraphQL-Update-User-Spike-Test)
+- [Delete User](#GraphQL-Delete-User-Spike-Test)
+- [Resend Confirmation Email To User](#GraphQL-Resend-Confirmation-Email-To-User-Spike-Test)
 
-### Get User Collection
 
-| URI                   | HTTP Method | Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | Users retrieved with each request|                          
-|-----------------------|-------------|------------|---------------|---------------|------------------|---------------|----------------------------------|
-| /api/users/           | GET         | 300        | 300           | 5s            | 20s              | 5s            |                         50       |
+### Get User Stress Test
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/2a60da98-0060-4d4b-b32c-66234e7ba518)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/db799906-c642-4483-9cbe-ab27a451c7de)
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| /api/users/{id}       | GET         | 300        |           | 300           | 5s            | 20s              | 5s            |       |
 
-[Go back to navigation](#REST-API)
 
-### Create User
+[Go back to navigation](#Stress-testing)
 
-| URI                   | HTTP Method | Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|-----------------------|-------------|------------|---------------|---------------|------------------|---------------|
-| /api/users            | POST        | 100        | 100           | 5s            | 20s              | 5s            |   
+### Get User Collection Stress Test
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/65a8acd9-2e90-42fb-9387-3cf59d32eca6)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/d2ef40e6-b4b1-41a7-b031-4465372f831b)
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | Users retrieved with each request| P(99) |                        
+|-----------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|----------------------------------|-------|
+| /api/users/           | GET         | 300        |           | 300           | 5s            | 20s              | 5s            |                         50       |       |
 
-[Go back to navigation](#REST-API)
 
-### Create User Batch
+[Go back to navigation](#Stress-testing)
 
-| URI                   | HTTP Method | Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|-----------------------|-------------|------------|---------------|---------------|------------------|---------------|
-| /api/users/batch      | POST        | 100        | 100           | 5s            | 20s              | 5s            |  
+### Create User Stress Test
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/78c85751-8109-4ccf-80f8-f82edb87c890)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/6445bfb6-07be-4260-bdd8-0615079d7c2e)
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| /api/users            | POST        | 100        |           | 100           | 5s            | 20s              | 5s            |       |   
 
-[Go back to navigation](#REST-API)
 
-### Confirm User
+[Go back to navigation](#Stress-testing)
 
-| URI                   | HTTP Method | Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|-----------------------|-------------|------------|---------------|---------------|------------------|---------------|
-| /api/users/confirm    | PATCH       | 150        | 150           | 5s            | 20s              | 5s            |  
+### Create User Batch Stress Test
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/45a0dc2b-6877-4922-8c8b-22b28dfa755a)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/e5814936-00d9-495d-a800-6c7b65f04b61)
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                           
+|-----------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| /api/users/batch      | POST        | 100        |           | 100           | 5s            | 20s              | 5s            |       |  
 
-[Go back to navigation](#REST-API)
 
-### Replace User
+[Go back to navigation](#Stress-testing)
 
-| URI                   | HTTP Method | Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|-----------------------|-------------|------------|---------------|---------------|------------------|---------------|
-| /api/users/{id}       | PUT         | 150        | 150           | 5s            | 20s              | 5s            |  
+### Confirm User Stress Test
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/0e1303d2-3035-47f6-a6aa-17137682fb89)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/23bb8aaf-b66a-4e1a-a70c-f8e05449a486)
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| /api/users/confirm    | PATCH       | 150        |           | 150           | 5s            | 20s              | 5s            |       |  
 
-[Go back to navigation](#REST-API)
 
-### Update User
 
-| URI                   | HTTP Method | Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|-----------------------|-------------|------------|---------------|---------------|------------------|---------------|
-| /api/users/{id}       | PATCH       | 150        | 150           | 5s            | 20s              | 5s            |  
+[Go back to navigation](#Stress-testing)
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/45b264c6-46c9-43d7-b48a-9d42bd0e34d0)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/e72e341f-d688-405c-8962-6881a48f0052)
+### Replace User Stress Test
 
-[Go back to navigation](#REST-API)
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| /api/users/{id}       | PUT         | 150        |           | 150           | 5s            | 20s              | 5s            |       |  
 
-### Delete User
 
-| URI                   | HTTP Method | Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|-----------------------|-------------|------------|---------------|---------------|------------------|---------------|
-| /api/users/{id}       | DELETE      | 150        | 150           | 5s            | 20s              | 5s            |  
+[Go back to navigation](#Stress-testing)
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/f75fac33-215f-4c88-9d2b-26d71712a9a2)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/aa0a8e54-7e6a-4df5-9a9b-532f6779ce72)
+### Update User Stress Test
 
-[Go back to navigation](#REST-API)
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| /api/users/{id}       | PATCH       | 150        |           | 150           | 5s            | 20s              | 5s            |       |  
 
-### Resend Confirmation Email To User
 
-| URI                                             | HTTP Method | Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|-------------------------------------------------|-------------|------------|---------------|---------------|------------------|---------------|
-| /api/users/{id}/resend-confirmation-email       | POST        | 150        | 150           | 5s            | 20s              | 5s            |  
+[Go back to navigation](#Stress-testing)
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/1d159067-07e7-4ad9-9e07-f7aacd3ed62d)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/91a73b2c-53a4-4d86-974e-8f0ffaa3056a)
+### Delete User Stress Test
 
-[Go back to navigation](#REST-API)
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| /api/users/{id}       | DELETE      | 150        |           | 150           | 5s            | 20s              | 5s            |       |  
 
-### OAuth
 
-| URI                    | HTTP Method | Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|------------------------|-------------|------------|---------------|---------------|------------------|---------------|
-| /api/oauth/token       | POST        | 150        | 150           | 5s            | 20s              | 5s            | 
+[Go back to navigation](#Stress-testing)
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/1d7f98c0-f8fa-4326-a059-5842bdfe68ca)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/428503dd-3614-4792-bb7a-516cf03ffa4a)
+### Resend Confirmation Email To User Stress Test
 
-[Go back to navigation](#REST-API)
+| URI                                             | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|-------------------------------------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| /api/users/{id}/resend-confirmation-email       | POST        | 150        |           | 150           | 5s            | 20s              | 5s            |       |  
 
-### GraphQL Get User
 
-| Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|------------|---------------|---------------|------------------|---------------|
-| 300        | 300           | 5s            | 20s              | 5s            | 
+[Go back to navigation](#Stress-testing)
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/f0faeae7-b761-4c3b-8f1d-6eceb22c24aa)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/3e812a6f-a2da-42d4-9cfc-56c2ca919b3f)
+### OAuth Stress Test
 
-[Go back to navigation](#REST-API)
+| URI                    | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|------------------------|-------------|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| /api/oauth/token       | POST        | 150        |           | 150           | 5s            | 20s              | 5s            |       | 
 
-### GraphQL Get User Collection
 
-| Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | Users retrieved with each request|                          
-|------------|---------------|---------------|------------------|---------------|----------------------------------|
-| 300        | 300           | 5s            | 20s              | 5s            |                         50       |
+[Go back to navigation](#Stress-testing)
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/92a85626-421a-4c2b-ba58-265c653a5c12)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/7909c808-29e3-4d10-829e-2870f39b5b94)
+### GraphQL Get User Stress Test
 
-[Go back to navigation](#REST-API)
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| 300        |           | 300           | 5s            | 20s              | 5s            |       | 
 
-### GraphQL Create User
+[Go back to navigation](#Stress-testing)
 
-| Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|------------|---------------|---------------|------------------|---------------|
-| 100        | 100           | 5s            | 20s              | 5s            | 
+### GraphQL Get User Collection Stress Test
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/8e731bf1-f1a3-4567-b508-cee1770731da)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/3905ccd0-1fc8-48e8-8b65-59bfdf9dafb3)
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | Users retrieved with each request| P(99) |                          
+|------------|-----------|---------------|---------------|------------------|---------------|----------------------------------|-------|
+| 300        |           | 300           | 5s            | 20s              | 5s            |                         50       |       |
 
-[Go back to navigation](#REST-API)
 
-### GraphQL Confirm User
+[Go back to navigation](#Stress-testing)
 
-| Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|------------|---------------|---------------|------------------|---------------|
-| 150        | 150           | 5s            | 20s              | 5s            |
+### GraphQL Create User Stress Test
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/90db7e5d-eb92-4890-9bf9-ea5ceb39cbe1)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/f9837994-d108-492a-8de9-00403cb8ffbb)
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| 100        |           | 100           | 5s            | 20s              | 5s            |       | 
 
-[Go back to navigation](#REST-API)
 
-### GraphQL Update User
+[Go back to navigation](#Stress-testing)
 
-| Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|------------|---------------|---------------|------------------|---------------|
-| 150        | 150           | 5s            | 20s              | 5s            |
+### GraphQL Confirm User Stress Test
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/e8d4cf67-83b3-4775-a778-01aeac1eb367)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/12edb4ee-c855-4511-97f4-862f3c1a00d7)
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| 150        |           | 150           | 5s            | 20s              | 5s            |       |
 
-[Go back to navigation](#REST-API)
 
-### GraphQL Delete User
 
-| Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|------------|---------------|---------------|------------------|---------------|
-| 150        | 150           | 5s            | 20s              | 5s            |
+[Go back to navigation](#Stress-testing)
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/5558dc80-c8b8-4a7f-8604-44c94c9d14e0)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/1cef0bd8-9f9e-47d8-a89e-221b1e9b2b18)
+### GraphQL Update User Stress Test
 
-[Go back to navigation](#REST-API)
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| 150        |           | 150           | 5s            | 20s              | 5s            |       |
 
-### GraphQL Resend Confirmation Email To User
 
-| Target RPS | Virtual Users | Rise Duration | Plateau Duration | Fall Duration |                          
-|------------|---------------|---------------|------------------|---------------|
-| 150        | 150           | 5s            | 20s              | 5s            |
+[Go back to navigation](#Stress-testing)
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/767cd20a-cae1-4047-8551-7dfbd11187f8)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/2be1c878-13da-4582-88be-2bb834287254)
+### GraphQL Delete User Stress Test
 
-[Go back to navigation](#REST-API)
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| 150        |           | 150           | 5s            | 20s              | 5s            |       |
+
+
+[Go back to navigation](#Stress-testing)
+
+### GraphQL Resend Confirmation Email To User Stress Test
+
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Plateau Duration | Fall Duration | P(99) |                          
+|------------|-----------|---------------|---------------|------------------|---------------|-------|
+| 150        |           | 150           | 5s            | 20s              | 5s            |       |
+
+
+[Go back to navigation](#Stress-testing)
+
+
+
+
+
+
+
+
+
+### Get User Spike Test
+
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
+| /api/users/{id}       | GET         | 300        |           | 300           | 5s            | 5s            |       |
+
+
+[Go back to navigation](#Spike-testing)
+
+### Get User Collection Spike Test
+
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | Users retrieved with each request| P(99) |                        
+|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|----------------------------------|-------|
+| /api/users/           | GET         | 300        |           | 300           | 5s            | 5s            |                         50       |       |
+
+
+[Go back to navigation](#Spike-testing)
+
+### Create User Spike Test
+
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
+| /api/users            | POST        | 100        |           | 100           | 5s            | 5s            |       |   
+
+
+[Go back to navigation](#Spike-testing)
+
+### Create User Batch Spike Test
+
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                           
+|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
+| /api/users/batch      | POST        | 100        |           | 100           | 5s            | 5s            |       |  
+
+
+[Go back to navigation](#Spike-testing)
+
+### Confirm User Spike Test
+
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
+| /api/users/confirm    | PATCH       | 150        |           | 150           | 5s            | 5s            |       |  
+
+
+
+[Go back to navigation](#Spike-testing)
+
+### Replace User Spike Test
+
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
+| /api/users/{id}       | PUT         | 150        |           | 150           | 5s            | 5s            |       |  
+
+
+[Go back to navigation](#Spike-testing)
+
+### Update User Spike Test
+
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
+| /api/users/{id}       | PATCH       | 150        |           | 150           | 5s            | 5s            |       |  
+
+
+[Go back to navigation](#Spike-testing)
+
+### Delete User Spike Test
+
+| URI                   | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|-----------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
+| /api/users/{id}       | DELETE      | 150        |           | 150           | 5s            | 5s            |       |  
+
+
+[Go back to navigation](#Spike-testing)
+
+### Resend Confirmation Email To User Spike Test
+
+| URI                                             | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|-------------------------------------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
+| /api/users/{id}/resend-confirmation-email       | POST        | 150        |           | 150           | 5s            | 5s            |       |  
+
+
+[Go back to navigation](#Spike-testing)
+
+### OAuth Spike Test
+
+| URI                    | HTTP Method | Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|------------------------|-------------|------------|-----------|---------------|---------------|---------------|-------|
+| /api/oauth/token       | POST        | 150        |           | 150           | 5s            | 5s            |       | 
+
+
+[Go back to navigation](#Spike-testing)
+
+### GraphQL Get User Spike Test
+
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|------------|-----------|---------------|---------------|---------------|-------|
+| 300        |           | 300           | 5s            | 5s            |       | 
+
+[Go back to navigation](#Spike-testing)
+
+### GraphQL Get User Collection Spike Test
+
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | Users retrieved with each request| P(99) |                          
+|------------|-----------|---------------|---------------|---------------|----------------------------------|-------|
+| 300        |           | 300           | 5s            | 5s            |                         50       |       |
+
+
+[Go back to navigation](#Spike-testing)
+
+### GraphQL Create User Spike Test
+
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|------------|-----------|---------------|---------------|---------------|-------|
+| 100        |           | 100           | 5s            | 5s            |       | 
+
+
+[Go back to navigation](#Spike-testing)
+
+### GraphQL Confirm User Spike Test
+
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|------------|-----------|---------------|---------------|---------------|-------|
+| 150        |           | 150           | 5s            | 5s            |       |
+
+
+
+[Go back to navigation](#Spike-testing)
+
+### GraphQL Update User Spike Test
+
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|------------|-----------|---------------|---------------|---------------|-------|
+| 150        |           | 150           | 5s            | 5s            |       |
+
+
+[Go back to navigation](#Spike-testing)
+
+### GraphQL Delete User Spike Test
+
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|------------|-----------|---------------|---------------|---------------|-------|
+| 150        |           | 150           | 5s            | 5s            |       |
+
+
+[Go back to navigation](#Spike-testing)
+
+### GraphQL Resend Confirmation Email To User Spike Test
+
+| Target RPS | Real RPS  | Virtual Users | Rise Duration | Fall Duration | P(99) |                          
+|------------|-----------|---------------|---------------|---------------|-------|
+| 150        |           | 150           | 5s            | 5s            |       |
+
+
+[Go back to navigation](#Spike-testing)
+
+
 
 Learn more about [[Testing Documentation|Testing-Documentation]].
   
