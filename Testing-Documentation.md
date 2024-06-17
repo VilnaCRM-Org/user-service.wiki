@@ -87,13 +87,14 @@ The 'config.json.dist' in the `/tests/Load` directory serves as an example of lo
 There is a wide range of customizable options, starting with a global setting for all load test scripts. Here is an example of them:
 
 ```bash
-    "apiHost": "localhost",
-    "mailCatcherPort": "1080",
-    "batchSize": 50,
-    "autoDetermineUsersToInsert": true,
-    "usersToInsert": 20,
-    "delayBetweenScenarios": 30,
-    "gettingEmailMaxRetries": 50,
+    "apiHost":"localhost",
+    "apiPort":"8081",
+    "mailCatcherPort":"1080",
+    "batchSize":5000,
+    "delayBetweenScenarios":30,
+    "gettingEmailMaxRetries":300,
+    "usersFileLocation":"/loadTests/",
+    "usersFileName":"users.json",
 ```
 
 Also, you can customize plenty of options for each separate script, and even for each load type. Here is an example:
@@ -139,20 +140,32 @@ Also, you can customize plenty of options for each separate script, and even for
 
 ### Execution
 
-Run `make load-tests` to execute load tests. If you take a closer look at this command in the 'Makefile', you'll see, that each load test script is executed separately. You can set these CLI options for each script execution, to exclude specific types of load.
+Run `make load-tests` to execute load tests for each endpoint with all load scenarios. Also, you can test only specific load types by using one of the following commands:
  
 ```bash
-    -e run_smoke=false
-    -e run_average=false 
-    -e run_stress=false 
-    -e run_spike=false
+    make smoke-load-tests
+    make average-load-tests
+    make stress-load-tests
+    make spike-load-tests
 ```
 
-Here is an example of usage, that will execute only smoke test for this script: 
+To run only one load test, you can use the following command: 
 
 ```bash
-    $(K6) /scripts/getUser.js -e run_average=false -e run_stress=false -e run_spike=false
+    make execute-load-tests-script scenario=<LOAD_TEST_NAME>
 ```
+
+<LOAD_TEST_NAME> should be equal to a load test script from a `/tests/Load/scripts` folder without a `.js` suffix.
+
+By default, all load types will be executed, but you can disable some of them by adding the following CLI options:
+
+```bash
+    runSmoke=false
+    runAverage=false
+    runStress=false
+    runSpike=false
+```
+After the load test execution, you'll find `.html` reports in a `/tests/Load/loadTestsResults` folder.
 
 ## End-to-End (E2E) Testing
 
