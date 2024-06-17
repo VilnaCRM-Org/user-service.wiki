@@ -64,10 +64,12 @@ The User Service includes a comprehensive suite for load testing its endpoints. 
 First of all, there are settings common for each testing script. Here is their breakdown: 
 
 - `apiHost`: Specifies the hostname for the API to make requests to.
+- `apiPort`: Specifies the post for the API to be added to a host.
 - `mailCatcherPort`: Specifies the port number for MailCatcher, to retrieve confirmation tokens.
 - `batchSize`: Specifies the batch size, used for inserted users before script execution.
 - `delayBetweenScenarios`: Specifies the delay (in seconds) between scenarios execution.
-- `gettingEmailMaxRetries`: Specifies the maximum number of retries for getting emails. Used in scenarios that access emails sent to users, and required to level out email delivery time.
+- `usersFileName`: Specifies the name of a `.json`, which contains the data of inserted users.
+- `usersFileLocation`: Specifies the location of a `.json` file with users, relative to a `/tests/Load` folder.
 
 ### Endpoint Settings
 
