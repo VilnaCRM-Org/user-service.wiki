@@ -12,6 +12,8 @@ To ensure our User Service is optimized for high performance, we conducted exten
 ### Software Specifications:
 - **Operating System:** Ubuntu 24.04 LTS
 - **User Service Version:** 1.0.0
+- **PHP Version:** 8.2
+- **Symfony Version:** 6.3
 - **Database:** MariaDB 11.4
 - **Load Testing Tools:** Grafana K6
 
@@ -99,14 +101,12 @@ The most important metrics for each test, which you'll find in tables include:
 
 ### Confirm User Test
 
-**NOTE:** results of this test are highly influenced by SMTP server performance.
-
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 200        | 57        | 200           | 10s            | 10s            | 16s   |  
+| 500        | 318       | 500           | 10s            | 10s            | 450ms |  
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/34be829a-d960-47f5-85aa-4047da0fff0a)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/81207dfa-0826-4ed7-9193-28bc99c882bc)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/7d65df49-bc38-48cc-a77e-bc8902ba1c63)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/1d8fb524-3c91-41e4-aee1-f5000f35dd6d)
 
 [Go back to navigation](#REST-API)
 
@@ -200,14 +200,12 @@ The most important metrics for each test, which you'll find in tables include:
 
 ### GraphQL Confirm User Test
 
-**NOTE:** results of this test are highly influenced by SMTP server performance.
-
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 200        | 72        | 200           | 10s            | 10s            | 14s   |
+| 500        | 217       | 500           | 10s            | 10s            | 1s    |
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/fa665907-7b36-4ae1-be1d-d0b47816d098)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/acc2fea4-6490-4e07-be28-c9cb29375f89)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/41c0e301-8cdb-43aa-aa39-5bb637b5819a)
+![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/ae1e06e1-e7f6-48c9-b235-9bcff887b7fe)
 
 [Go back to navigation](#REST-API)
 
