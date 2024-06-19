@@ -101,6 +101,7 @@ Also, you can customize plenty of options for each separate script, and even for
 ```bash
     "getUser": {
             "setupTimeoutInMinutes": 10,
+            "teardownTimeoutInMinutes":10,
             "smoke": {
                 "threshold": 60,
                 "rps": 10,
