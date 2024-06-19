@@ -76,6 +76,7 @@ First of all, there are settings common for each testing script. Here is their b
 Each endpoint testing config has some common settings. Here is their breakdown:
 
 - `setupTimeoutInMinutes`: Specifies the time (in minutes) for setting up the load testing environment for each script before it will be executed.
+- `teardownTimeoutInMinutes`: Specifies the time (in minutes) finishing the load test script after execution.
 
 - `smoke`: Configuration for smoke testing.
   - `threshold`: Specifies the threshold for response time (in milliseconds).
