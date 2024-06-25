@@ -17,12 +17,7 @@ Before you begin, ensure you have the following installed on your system:
 
 1. **Clone the Repository**
 
-   We recommend using Linux to set up this service, but if you're using Windows, make sure to run these commands beforehand:
-
-    ```bash
-   git config --global core.autocrlf input
-   git config --global core.eol lf
-   ```
+   We recommend using Linux to set up this service.
 
    Then, start by cloning the repository to your local machine. Note, that the recommended way of doing it is using SSH. Check [this link](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) for more information.
 
