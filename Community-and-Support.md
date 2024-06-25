@@ -7,6 +7,7 @@ There are many ways to contribute to our project, from writing code and document
 ## Support Channels
 
 - **GitHub Issues**: For reporting bugs or requesting new features, please use our [GitHub Issues](https://github.com/vilnacrm-org/user-service/issues).
+- **Branches**: Branches should be based on issues, if your problem does not have issue, please previously create an issue [create branche](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-a-branch-for-an-issue).
 - **Pull Requests**: If you've made improvements to our project, open a [pull request](https://github.com/vilnacrm-org/user-service/pulls) to contribute your changes to the project.
 
 ## Reporting Issues
