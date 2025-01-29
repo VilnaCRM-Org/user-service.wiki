@@ -1,15 +1,15 @@
-In this page, we compare the performance metrics observed in two sets of load tests for the same application:
-1. **PHP-FPM** (traditional setup)
-2. **FrankenPHP** 
+On this page, we compare the performance metrics observed in two sets of load tests for the same application:
+1. **PHP-FPM** traditional setup
+2. **FrankenPHP** modern application server for PHP built on top of the Caddy web server
 
-Below, you will find a summary and analysis of the key metrics—**Requests per Second** (RPS) and **99th percentile latency** (P99)—across various endpoints and scenarios (REST and GraphQL). 
+Below, you will find a summary and analysis of the key metrics, such as **Requests per Second** (RPS) and **99th percentile latency** (P99) across various endpoints and scenarios (REST and GraphQL). 
 
 ---
 
 ## 1. Executive Summary
 
 - **Overall Throughput (RPS):**
-  - In many **Create/Update** endpoints (both REST and GraphQL), **FrankenPHP** was able to push **more real RPS** than PHP-FPM (e.g., Create User, Replace User, Update User).
+  - In many **Create/Update** endpoints (both REST and GraphQL), **FrankenPHP** pushed **more real RPS** than PHP-FPM (e.g., Create User, Replace User, Update User).
   - In some tests (e.g., Get User, Delete User), **PHP-FPM** had a slightly higher real RPS but also higher latency than FrankenPHP. 
   - Several tests (e.g., OAuth, Health, some GraphQL queries) showed **identical or very close real RPS** across both setups.
 
