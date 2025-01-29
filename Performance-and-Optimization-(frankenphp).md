@@ -45,6 +45,7 @@ The most important metrics for each test, which you'll find in tables include:
 - [Delete User](#Delete-User-Test)
 - [Resend Confirmation Email To User](#Resend-Confirmation-Email-To-User-Test)
 - [OAuth](#OAuth-Test)
+- [Health](#Health-Test)
 
 ### GraphQL
 - [Get User](#GraphQL-Get-User-Test)
@@ -164,6 +165,17 @@ The most important metrics for each test, which you'll find in tables include:
 
 ![image](https://github.com/user-attachments/assets/ea0fc951-1d38-41bf-947d-f4338e8e222c)
 ![image](https://github.com/user-attachments/assets/26d00abe-0f8b-486c-9e1d-08e12925480a)
+
+[Go back to navigation](#REST-API)
+
+### Health Test
+
+| Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|------------|-----------|---------------|----------------|----------------|-------|
+| 200        |  40       | 200           | 10s            | 10s            | 6ms   | 
+
+![image](https://github.com/user-attachments/assets/56162eed-e887-44d8-b71c-005d53814f52)
+![image](https://github.com/user-attachments/assets/16b7ebe1-44c6-4347-b3a8-8947035236c0)
 
 [Go back to navigation](#REST-API)
 
