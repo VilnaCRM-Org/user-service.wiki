@@ -167,6 +167,17 @@ The most important metrics for each test, which you'll find in tables include:
 
 [Go back to navigation](#REST-API)
 
+### Health Test
+
+| Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
+|------------|-----------|---------------|----------------|----------------|-------|
+| 200        |  40       | 200           | 10s            | 10s            | 8ms   | 
+
+![image](https://github.com/user-attachments/assets/f14f5897-a2a5-463f-8331-abbdbc6e427d)
+![image](https://github.com/user-attachments/assets/a879272b-3169-469d-b792-458a0374e83d)
+
+[Go back to navigation](#REST-API)
+
 ### GraphQL Get User Test
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
