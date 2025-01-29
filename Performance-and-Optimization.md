@@ -45,6 +45,7 @@ The most important metrics for each test, which you'll find in tables include:
 - [Delete User](#Delete-User-Test)
 - [Resend Confirmation Email To User](#Resend-Confirmation-Email-To-User-Test)
 - [OAuth](#OAuth-Test)
+- [Health](#Health-Test)
 
 ### GraphQL
 - [Get User](#GraphQL-Get-User-Test)
