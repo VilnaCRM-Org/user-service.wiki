@@ -2,18 +2,19 @@ Welcome to the **Performance and Optimization** GitHub page, which is dedicated 
 
 ## Testing Environment
 
-To ensure our User Service is optimized for high performance, we conducted extensive tests using a variety of hardware components. This allowed us to identify bottlenecks, optimize code, and achieve significant performance improvements. Below are the details of the hardware and software components used in our testing environment:
+To ensure our User Service is optimized for high performance, we conducted extensive testing using standardized infrastructure on AWS. This approach allows us to identify bottlenecks, optimize code, and achieve significant performance improvements. By utilizing AWS for our testing environment, we ensure consistency and uniformity across all tests, enabling developers to work with the same setup and achieve comparable results. This unified testing framework provides a reliable foundation for evaluating performance, regardless of geographic location or hardware variations, ensuring all team members can collaborate effectively on optimization efforts. Below are the details of the hardware and software components used in our testing environment:
 
 ### Server Specifications:
-- **CPU:** AMD Ryzen 7 7700X (8 cores, 16 threads, 4.5 GHz)
-- **Memory:** 32 GB DDR5 RAM
-- **Storage:** 1 TB NVMe SSD
+- **Instance Type:** c6i.4xlarge
+- **CPU:** 16 core
+- **Memory:** 32 GB RAM
+- **Storage:** 30 GB
 
 ### Software Specifications:
 - **Operating System:** Ubuntu 24.04 LTS
-- **User Service Version:** 1.0.0
+- **User Service Version:** 2.3.0
 - **PHP Version:** 8.2
-- **Symfony Version:** 6.3
+- **Symfony Version:** 7.4
 - **Database:** MariaDB 11.4
 - **Load Testing Tools:** Grafana K6
 
@@ -59,10 +60,11 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 500        | 210       | 500           | 10s            | 10s            |  38ms |
+| 400        | 62        | 400           | 10s            | 10s            |  6ms |
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/09561e1d-a513-461d-868b-f2d146504a0c)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/bd1892f3-4279-49cc-bbf3-876f1d794437)
+![image](https://github.com/user-attachments/assets/08978579-a4f1-43ae-ad49-b2c3b58a4e3f)
+![image](https://github.com/user-attachments/assets/e25787b6-3b11-4b92-95c6-b5f812207f04)
+
 
 [Go back to navigation](#REST-API)
 
@@ -70,10 +72,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | Users retrieved with each request| P(99) |                        
 |------------|-----------|---------------|----------------|----------------|----------------------------------|-------|
-| 500        | 211       | 500           | 10s            | 10s            |                         50       | 142ms |
+| 400        | 62        | 400           | 10s            | 10s            |                         50       | 13ms  |
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/00a28bc7-e1d1-46c2-8017-767928d0aa49)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/0c97c970-f7fa-49f9-9407-d30ce7251b66)
+![image](https://github.com/user-attachments/assets/b0a53b62-4dc7-4774-8006-2a57cb0d7e3c)
+![image](https://github.com/user-attachments/assets/57cca0d9-5c97-4150-a5a5-26106820416d)
 
 [Go back to navigation](#REST-API)
 
@@ -81,10 +83,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99)  |                          
 |------------|-----------|---------------|----------------|----------------|--------|
-| 400        | 188       | 400           | 10s            | 10s            | 1s     |   
+| 200        | 24        | 200           | 10s            | 10s            | 3s     |   
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/f6aaeddc-2e28-41cb-adaf-89af8470634f)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/326ac0b8-1f1b-4b7a-8910-8ad2fd5dd263)
+![image](https://github.com/user-attachments/assets/695725de-94e9-48a4-a835-72b9a6619b22)
+![image](https://github.com/user-attachments/assets/a9b4829b-2787-4704-af11-e07e29fcd0ec)
 
 [Go back to navigation](#REST-API)
 
@@ -92,10 +94,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | BatchSize | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99)  |                           
 |------------|-----------|-----------|---------------|----------------|----------------|--------|
-| 150        | 10        | 73        | 150           | 10s            | 10s            | 1s     |  
+| 200        | 10        | 9         | 200           | 10s            | 10s            | 8s     |  
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/d8b851e4-552f-482d-a1a0-9aa5895c19e2)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/c62ef27e-0ba8-4401-bb15-0ddfcd798cd1)
+![image](https://github.com/user-attachments/assets/27137601-44c4-4673-ac2b-6dde91c6b30d)
+![image](https://github.com/user-attachments/assets/8ed4d76a-700d-43a6-bf64-c878d404105e)
 
 [Go back to navigation](#REST-API)
 
@@ -103,10 +105,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 500        | 318       | 500           | 10s            | 10s            | 450ms |  
+| 200        | 75        | 200           | 10s            | 10s            | 10ms  |  
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/7d65df49-bc38-48cc-a77e-bc8902ba1c63)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/1d8fb524-3c91-41e4-aee1-f5000f35dd6d)
+![image](https://github.com/user-attachments/assets/ae77c677-0300-483a-bf13-6ab07aa813f4)
+![image](https://github.com/user-attachments/assets/b07f8fd5-814d-4c7c-8e4a-93c33b262c2a)
 
 [Go back to navigation](#REST-API)
 
@@ -114,10 +116,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 400        | 187       | 400           | 10s            | 10s            | 1s    |  
+| 200        | 23        | 200           | 10s            | 10s            | 3s    |  
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/7c321d49-60b3-4a5d-b5af-3ca901f162b1)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/8076b18f-1581-496f-837e-7dfc734e583e)
+![image](https://github.com/user-attachments/assets/afc13378-58bf-40c3-997c-3d84bf475469)
+![image](https://github.com/user-attachments/assets/eaf59243-fec3-455c-add7-e9c880fa53e6)
 
 [Go back to navigation](#REST-API)
 
@@ -125,10 +127,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 400        | 175       | 400           | 10s            | 10s            | 1s    |  
+| 200        | 23        | 200           | 10s            | 10s            | 4s    |  
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/0afd879b-9ba6-4ce5-94c0-e7b6c105ccce)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/49bfaf12-f3e8-49ec-9c3a-0f1094d0ad7d)
+![image](https://github.com/user-attachments/assets/ea2f9bad-be3d-4985-8fc2-7941e812f147)
+![image](https://github.com/user-attachments/assets/7033be7b-cabc-4903-b68e-3c38cf14046d)
 
 [Go back to navigation](#REST-API)
 
@@ -136,10 +138,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  |  Fall Duration | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 500        | 205       | 500           | 10s            | 10s            | 17ms  |  
+| 400        | 47        | 400           | 10s            | 10s            | 10ms  |  
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/395ddf03-459a-40c5-8ae2-e8b2617b088c)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/3b002525-233d-4787-9656-13efa6f3c3f2)
+![image](https://github.com/user-attachments/assets/6ae7f858-9525-421b-b3dc-dd91f1cf0f4b)
+![image](https://github.com/user-attachments/assets/10bc0498-3c3e-46c0-9d5b-5771904dd58e)
 
 [Go back to navigation](#REST-API)
 
@@ -147,10 +149,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 400        | 187       | 400           | 10s            | 10s            | 120ms |  
+| 200        | 22        | 200           | 10s            | 10s            | 4s    |  
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/60ef0186-fe44-40ef-b27e-bdcb4d11e1f3)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/927c4f0d-1a52-4b5a-9715-165039a0c634)
+![image](https://github.com/user-attachments/assets/e17ec987-42b1-4867-bd93-c214217bae5e)
+![image](https://github.com/user-attachments/assets/5954f769-ee45-4e4c-9fc7-089d2f017a21)
 
 [Go back to navigation](#REST-API)
 
@@ -158,10 +160,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 400        |  198      | 400           | 10s            | 10s            | 14ms  | 
+| 400        |  48       | 400           | 10s            | 10s            | 87ms  | 
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/e67d2ebd-5938-4fc2-bc68-e0c25840ce04)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/feb86599-52eb-4762-bb68-5629347077a1)
+![image](https://github.com/user-attachments/assets/308a1efc-5205-4e64-bfdd-f4ee3151d5a2)
+![image](https://github.com/user-attachments/assets/2962ab51-7c68-496c-ad05-de0be3593b3d)
 
 [Go back to navigation](#REST-API)
 
@@ -169,10 +171,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 500        | 187       | 500           | 10s            | 10s            | 259ms | 
+| 400        | 62        | 400           | 10s            | 10s            | 25ms  | 
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/2261b428-7d88-467c-8fea-d6f5bd18655d)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/1986dc6b-ff4a-466d-8b61-0b9f88312724)
+![image](https://github.com/user-attachments/assets/0676fa54-27dc-4107-914e-f89e99eec7ca)
+![image](https://github.com/user-attachments/assets/f45ac6c7-20b6-439c-a013-95cafbe7b841)
 
 [Go back to navigation](#REST-API)
 
@@ -180,10 +182,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | Users retrieved with each request| P(99) |                          
 |------------|-----------|---------------|----------------|----------------|----------------------------------|-------|
-| 500        | 212       | 500           | 10s            | 10s            | 50                               | 402ms |
+| 400        | 62        | 400           | 10s            | 10s            | 50                               | 15ms  |
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/5c820e41-d8a7-40eb-9e29-981a09181ff6)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/735d9ca5-2bb5-48b6-8622-23fb9acaed5f)
+![image](https://github.com/user-attachments/assets/b244ca63-b4cf-4474-a588-514a9482386d)
+![image](https://github.com/user-attachments/assets/9ade9e0f-6d21-4b4d-9426-5c6310e3aa72)
 
 [Go back to navigation](#REST-API)
 
@@ -191,10 +193,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 400        | 198       | 400           | 10s            | 10s            | 1s    | 
+| 200        | 24        | 200           | 10s            | 10s            | 3s    | 
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/3ae47228-8249-46bb-8b73-221b257352d8)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/f9dd91b1-c1fa-4cc2-b6d2-398352236966)
+![image](https://github.com/user-attachments/assets/b41ed804-2817-40ab-b482-4cafd2bc748f)
+![image](https://github.com/user-attachments/assets/9193a707-7f22-43c5-935b-9ddd4aa29b6e)
 
 [Go back to navigation](#REST-API)
 
@@ -202,10 +204,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 500        | 217       | 500           | 10s            | 10s            | 1s    |
+| 200        | 76        | 200           | 10s            | 10s            | 14ms  |
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/41c0e301-8cdb-43aa-aa39-5bb637b5819a)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/ae1e06e1-e7f6-48c9-b235-9bcff887b7fe)
+![image](https://github.com/user-attachments/assets/e766ae54-f008-45e2-a899-e074187b453d)
+![image](https://github.com/user-attachments/assets/c83d1e28-4f43-4e74-b057-5a872da758e9)
 
 [Go back to navigation](#REST-API)
 
@@ -213,10 +215,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 350        | 161       | 350           | 10s            | 10s            | 1s    |
+| 200        | 23        | 200           | 10s            | 10s            | 3s    |
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/c006c813-9f39-4181-88dc-a67905e9593a)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/69e93b44-2fdc-4002-a36b-a591bf45d997)
+![image](https://github.com/user-attachments/assets/d83a1e07-9402-449b-8ee2-a7446a5e1061)
+![image](https://github.com/user-attachments/assets/42824035-e35b-4b61-8fb2-7ef9e9a06b57)
 
 [Go back to navigation](#REST-API)
 
@@ -224,10 +226,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 500        | 205       | 500           | 10s            | 10s            | 17ms  |
+| 400        | 47        | 400           | 10s            | 10s            | 11ms  |
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/14f60e48-cba3-416e-b288-bd65b87baad5)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/2a9e9804-19c1-41d7-aa0c-46d35c7d7b28)
+![image](https://github.com/user-attachments/assets/830a411b-3d79-4107-a75b-403d1477e692)
+![image](https://github.com/user-attachments/assets/2f1f84e3-913e-42c4-bf0c-50d4fb389ac8)
 
 [Go back to navigation](#REST-API)
 
@@ -235,10 +237,10 @@ The most important metrics for each test, which you'll find in tables include:
 
 | Target RPS | Real RPS  | Virtual Users | Rise Duration  | Fall Duration  | P(99) |                          
 |------------|-----------|---------------|----------------|----------------|-------|
-| 400        | 187       | 400           | 10s            | 10s            | 120ms |
+| 200        | 22        | 200           | 10s            | 10s            | 3s    |
 
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/ea418962-6e77-4e7b-b07f-6d62e88d9771)
-![image](https://github.com/VilnaCRM-Org/user-service/assets/81823080/747266cd-030b-4dcf-a659-530884713e81)
+![image](https://github.com/user-attachments/assets/7a492b2e-dba5-4b46-8bff-6c81b1453ecb)
+![image](https://github.com/user-attachments/assets/ee19a537-72ee-47fa-9aeb-1a3c23da6937)
 
 [Go back to navigation](#REST-API)
 
