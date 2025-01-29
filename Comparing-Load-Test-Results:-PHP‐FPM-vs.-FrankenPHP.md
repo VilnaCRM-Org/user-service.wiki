@@ -299,7 +299,7 @@ Below is a detailed breakdown per endpoint.
 The data strongly suggests that **FrankenPHP** provides better or comparable performance in most scenarios, particularly in terms of **lower tail latency** (99th percentile) and higher RPS for create/update workloads.
 
 - **If your application** is sensitive to **response times** (e.g., you need consistently fast user interactions, or your load tests revolve around tail latency), **FrankenPHP** appears to offer a substantial advantage.
-- **If your main concern** is raw throughput for simpler endpoints (like basic read operations), you may not see as large a difference. However, for the majority of test cases—especially underwrite or mixed loads—FrankenPHP yields both **higher throughput** and **better worst-case latency**.
+- **If your main concern** is raw throughput for simpler endpoints (like basic read operations), you may not see as large a difference. However, for the majority of test cases, especially underwritten or mixed loads, FrankenPHP yields both **higher throughput** and **better worst-case latency**.
 
 Ultimately, **FrankenPHP** has shown promise as an alternative to the traditional **PHP-FPM** stack, with the caveat that it is still relatively new and may have a smaller ecosystem. If performance is a critical factor, it’s worth evaluating FrankenPHP in a production-like environment.
 
