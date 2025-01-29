@@ -108,7 +108,7 @@ The most important metrics for each test, which you'll find in tables include:
 |------------|-----------|---------------|----------------|----------------|-------|
 | 200        | 75        | 200           | 10s            | 10s            | 10ms  |  
 
-![image](https://github.com/user-attachments/assets/ae77c677-0300-483a-bf13-6ab07aa813f4)
+![image](https://github.com/user-attachments/assets/4b11b4c8-71b7-431d-a962-fda920d679f1)
 ![image](https://github.com/user-attachments/assets/b07f8fd5-814d-4c7c-8e4a-93c33b262c2a)
 
 [Go back to navigation](#REST-API)
@@ -130,7 +130,7 @@ The most important metrics for each test, which you'll find in tables include:
 |------------|-----------|---------------|----------------|----------------|-------|
 | 200        | 23        | 200           | 10s            | 10s            | 4s    |  
 
-![image](https://github.com/user-attachments/assets/ea2f9bad-be3d-4985-8fc2-7941e812f147)
+![image](https://github.com/user-attachments/assets/d116710f-8b45-485d-950f-b211d8489463)
 ![image](https://github.com/user-attachments/assets/7033be7b-cabc-4903-b68e-3c38cf14046d)
 
 [Go back to navigation](#REST-API)
@@ -141,7 +141,7 @@ The most important metrics for each test, which you'll find in tables include:
 |------------|-----------|---------------|----------------|----------------|-------|
 | 400        | 47        | 400           | 10s            | 10s            | 10ms  |  
 
-![image](https://github.com/user-attachments/assets/6ae7f858-9525-421b-b3dc-dd91f1cf0f4b)
+![image](https://github.com/user-attachments/assets/ffb83454-c5a9-4c1a-b656-11b47b9d1a36)
 ![image](https://github.com/user-attachments/assets/10bc0498-3c3e-46c0-9d5b-5771904dd58e)
 
 [Go back to navigation](#REST-API)
@@ -152,7 +152,7 @@ The most important metrics for each test, which you'll find in tables include:
 |------------|-----------|---------------|----------------|----------------|-------|
 | 200        | 22        | 200           | 10s            | 10s            | 4s    |  
 
-![image](https://github.com/user-attachments/assets/e17ec987-42b1-4867-bd93-c214217bae5e)
+![image](https://github.com/user-attachments/assets/9d4f5b33-b13b-4462-9efc-f2c07456d2c7)
 ![image](https://github.com/user-attachments/assets/5954f769-ee45-4e4c-9fc7-089d2f017a21)
 
 [Go back to navigation](#REST-API)
@@ -229,7 +229,7 @@ The most important metrics for each test, which you'll find in tables include:
 |------------|-----------|---------------|----------------|----------------|-------|
 | 200        | 23        | 200           | 10s            | 10s            | 3s    |
 
-![image](https://github.com/user-attachments/assets/d83a1e07-9402-449b-8ee2-a7446a5e1061)
+![image](https://github.com/user-attachments/assets/ff06fac5-1316-48d6-a10d-3befa6ca56a3)
 ![image](https://github.com/user-attachments/assets/42824035-e35b-4b61-8fb2-7ef9e9a06b57)
 
 [Go back to navigation](#REST-API)
@@ -240,7 +240,7 @@ The most important metrics for each test, which you'll find in tables include:
 |------------|-----------|---------------|----------------|----------------|-------|
 | 400        | 47        | 400           | 10s            | 10s            | 11ms  |
 
-![image](https://github.com/user-attachments/assets/830a411b-3d79-4107-a75b-403d1477e692)
+![image](https://github.com/user-attachments/assets/8e7603ee-c3a6-4877-88dc-7eb255926d9f)
 ![image](https://github.com/user-attachments/assets/2f1f84e3-913e-42c4-bf0c-50d4fb389ac8)
 
 [Go back to navigation](#REST-API)
