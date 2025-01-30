@@ -13,8 +13,8 @@ To ensure our User Service is optimized for high performance, we conducted exten
 ### Software Specifications:
 - **Operating System:** Ubuntu 24.04 LTS
 - **User Service Version:** 2.3.0
-- **PHP Version:** 8.2
-- **Symfony Version:** 7.4
+- **PHP Version:** 8.3
+- **Symfony Version:** 7.1/7.2
 - **Database:** MariaDB 11.4
 - **Load Testing Tools:** Grafana K6
 
