@@ -23,7 +23,7 @@ To ensure our User Service is optimized for high performance, we conducted exten
 Here you will find the results of load tests for each User Service endpoint, with a graph, that shows how execution parameters were changing over time for different load scenarios. Also, the metric for Spike testing will be provided, alongside a table, that will show the most important of them.
 
 Each endpoint was tested for smoke, average, stress, and spike load scenarios. You can learn more about them [here](https://grafana.com/docs/k6/latest/testing-guides/test-types/). 
-Also, you can find HTML files with load test reports [here](https://github.com/VilnaCRM-Org/user-service/tree/main/.github/loadTestReports)
+Also, you can find HTML files with load test reports [here](https://github.com/VilnaCRM-Org/user-service/tree/main/tests/Load/results/franken)
 
 The most important metrics for each test, which you'll find in tables include:
 - **Target rps:** This number specifies the max requests per second rate, that will be reached during the test.
