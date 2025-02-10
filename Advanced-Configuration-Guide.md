@@ -9,8 +9,10 @@ The User Service utilizes environment variables for configuration to ensure that
 - `APP_SECRET`: A secret key used for cryptographic purposes, such as generating CSRF tokens or signing cookies.
 - `API_DOMAIN`: The domain name of the API.
 - `API_BASE_URL`: The base URL of the API, constructed using the `API_DOMAIN`.
-- `DB_ROOT_PASSWORD`: The root password for the MySQL database.
+- `DB_USER`: The username for the MySQL database.
+- `DB_PASSWORD`: The password for the MySQL database.
 - `DB_NAME`: The name of the MySQL database.
+- `DB_HOST`: Specifies the hostname or IP address where the MySQL database server is running.
 - `DB_PORT`: The port on which the MySQL database is running.
 - `DATABASE_URL`: The URL for connecting to the MySQL database, including the username, password, host, port, and database name.
 - `BATCH_SIZE`: The size of a batch for bulk inserts to a database.
