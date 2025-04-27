@@ -145,6 +145,7 @@ Additionally, we use:
 - **PHP Service Template**: [GitHub - php-service-template](https://github.com/VilnaCRM-Org/php-service-template)
 - **Figma** (UI/UX designs): [VilnaCRM Figma Project](https://www.figma.com/design/cbyqPMtiPNJGIIQH9eKZ9Y/VilnaCRM?node-id=19-965&t=WaLtNPlYvfpvAIJz-1)
 - **Architecture & Best Practices**: [php-ddd-example](https://github.com/CodelyTV/php-ddd-example)
+- **User Flow**: [miro board](https://miro.com/app/board/uXjVPQ3J5kI=/)
 - **C4 diagram**: [miro board](https://miro.com/app/board/uXjVPRE64mI=/)
 - **User Service**: [GitHub - website](https://github.com/VilnaCRM-Org/user-service) and its [Wiki](https://github.com/VilnaCRM-Org/user-service/wiki)
 - **Core Service**: [GitHub - core service](https://github.com/VilnaCRM-Org/core-service)
