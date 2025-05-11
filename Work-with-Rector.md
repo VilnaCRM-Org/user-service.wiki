@@ -1,3 +1,8 @@
+make rector-apply - command for applying rector
+make rector-dry-run - show diffs
+
+***
+
 Currently, there is a powerful tool installed in the project that automatically refactors code according to modern PHP standards and supported versions.
 
 To understand how it works, it is recommended to read the documentation first:
