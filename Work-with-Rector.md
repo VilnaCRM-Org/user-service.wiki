@@ -1,5 +1,6 @@
-make rector-apply - command for applying rector
-make rector-dry-run - show diffs
+`make rector-apply `- command for applying rector
+
+`make rector-dry-run` - show diffs
 
 ***
 
