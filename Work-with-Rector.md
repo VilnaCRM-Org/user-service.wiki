@@ -1,7 +1,9 @@
 Currently, there is a powerful tool installed in the project that automatically refactors code according to modern PHP standards and supported versions.
 
 To understand how it works, it is recommended to read the documentation first:
+
 👉 https://getrector.com/
+
 ⚙️ Configuration
 
 The process is controlled via the rector.php config file located in the root directory of the project.
@@ -13,11 +15,11 @@ It is best to manually create and adjust this file using the official documentat
 🚀 How to Use
 1. Install Rector
 
-composer require rector/rector --dev
+`composer require rector/rector --dev`
 
 2. Run Rector
 
-vendor/bin/rector
+`vendor/bin/rector`
 
 If the config file is missing, Rector will ask to generate one:
 
@@ -31,9 +33,11 @@ No "rector.php" config found. Should we generate it for you? [yes]:
 ` <?php`
 
  `use Rector\Config\RectorConfig;`
+
  `use Rector\Set\ValueObject\SetList;`
 
  `return RectorConfig::configure()`
+
      `->withPaths([`
          `__DIR__ . '/src',`
          `__DIR__ . '/tests',`
@@ -47,7 +51,7 @@ In this example:
 
 *     Enabled set: deadCode
 
-It’s recommended to use prepared sets, especially if you're using popular frameworks.
+It’s recommended to use prepared sets, especially if you're using popular frameworks and composer based method which will look in composer for needed framework version and predefined rules.
 4. Run Refactoring
 
 `vendor/bin/rector process`
