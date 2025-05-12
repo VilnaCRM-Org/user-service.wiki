@@ -58,11 +58,13 @@ In this example:
 *     Enabled set: deadCode
 
 It’s recommended to use prepared sets, especially if you're using popular frameworks and composer based method which will look in composer for needed framework version and predefined rules.
+
 4. Run Refactoring
 
 `vendor/bin/rector process`
 
 This will apply all rules defined in rector.php to the specified folders.
+
 5. (Optional) Preview Changes Without Modifying Code
 
 `vendor/bin/rector process --dry-run`
