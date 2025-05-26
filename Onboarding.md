@@ -149,6 +149,7 @@ Additionally, we use:
 - **C4 diagram**: [miro board](https://miro.com/app/board/uXjVPRE64mI=/)
 - **User Service**: [GitHub - website](https://github.com/VilnaCRM-Org/user-service) and its [Wiki](https://github.com/VilnaCRM-Org/user-service/wiki)
 - **Core Service**: [GitHub - core service](https://github.com/VilnaCRM-Org/core-service)
+- **Pull Requests**: [How to work with Pull Requests](https://github.com/VilnaCRM-Org/docs/wiki/Pull-Requests,-CI-Pipelines,-and-Review-Process)
 
 ### Recommended Online Courses & Tutorials
 - **Symfony Official Documentation**: [symfony](https://symfony.com/)
