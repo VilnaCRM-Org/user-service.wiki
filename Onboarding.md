@@ -31,6 +31,8 @@ This onboarding document aims to help new interns, trainees, and contributors qu
 ### IDE Recommendations
 - We recommend using **PHPStorm** with AI Assistant or **Cursor AI**. If you are a student, you can obtain a student license for free.
 
+Also, please install the [Coderabbit AI Plugin](https://www.coderabbit.ai/blog/www.coderabbit.ai/blog/ai-code-reviews-vscode-cursor-windsurf) into your IDE.
+
 ### Cloning Repositories & Installing Dependencies
 1. Navigate to the [VilnaCRM User Service repository](https://github.com/VilnaCRM-Org/user-service).
 2. Follow the “Minimal Installation” instructions in the repository’s README.
